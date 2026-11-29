@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <meta name="description" content="還沒到期的台灣優惠，依類別整理。過期的不會留在這頁。">
   <meta name="robots" content="noindex">
   <title>省錢情報</title>
@@ -410,6 +413,15 @@
       --hairline: rgba(12, 106, 130, 0.22);
     }
 
+    .cat-generic {
+      --fill: #e7eeea;
+      --ink: #24362c;
+      --soft: #52685c;
+      --mark: #3e5649;
+      --mark-ink: #f4faf6;
+      --hairline: rgba(62, 86, 73, 0.22);
+    }
+
     @media (prefers-color-scheme: dark) {
       .cat-ai {
         --fill: #2a2140;
@@ -482,6 +494,15 @@
         --mark-ink: #0c242c;
         --hairline: rgba(126, 208, 228, 0.3);
       }
+
+      .cat-generic {
+        --fill: #1c2822;
+        --ink: #e4f3ea;
+        --soft: #b7cfc0;
+        --mark: #c5ddd0;
+        --mark-ink: #14201a;
+        --hairline: rgba(197, 221, 208, 0.28);
+      }
     }
 
     .gate { margin: 0 auto 1.25rem; max-width: 22rem; }
@@ -534,6 +555,44 @@
 
     #desk[hidden] { display: none; }
 
+    .board-main { min-width: 0; }
+
+    @media (min-width: 720px) {
+      .board {
+        display: grid;
+        grid-template-columns: 12.6rem minmax(0, 1fr);
+        column-gap: 1.15rem;
+        align-items: start;
+      }
+
+      .board:has(> .chips-bar[hidden]) { display: block; }
+
+      .chips-bar {
+        position: static;
+        top: auto;
+        margin: 0;
+        padding: 0.2rem 0.75rem 0.2rem 0;
+        border-bottom: 0;
+        border-right: 1px solid var(--line);
+      }
+
+      .chips-bar.is-sticky {
+        position: sticky;
+        top: 0.75rem;
+      }
+
+      .chips {
+        flex-direction: column;
+        align-items: stretch;
+        overflow: visible;
+      }
+
+      .chip {
+        width: 100%;
+        white-space: normal;
+      }
+    }
+
     @media (max-width: 640px) {
       .masthead { padding: 1.45rem 0 1.2rem; }
     }
@@ -582,6 +641,9 @@
       <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M3.4 18.4c.5-2.5 2.2-3.8 3.8-3.8s3.3 1.3 3.8 3.8"/>
       <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12.6 15.2c.8-.5 1.8-.7 2.9-.5 1.5.4 2.5 1.5 3.1 3.7"/>
     </symbol>
+    <symbol id="icon-generic" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M7 7.5h10M7 12h10M7 16.5h6.5"/>
+    </symbol>
   </svg>
 
   <header class="masthead">
@@ -610,12 +672,16 @@
       </section>
       <div id="desk" hidden>
         <p id="updated" class="updated"></p>
-        <div class="chips-bar">
-          <nav id="chips" class="chips" role="tablist" aria-label="分類"></nav>
+        <div class="board">
+          <div class="chips-bar">
+            <nav id="chips" class="chips" role="tablist" aria-label="分類"></nav>
+          </div>
+          <div class="board-main">
+            <p id="empty" class="status" hidden>目前沒有還沒到期的優惠。</p>
+            <p id="status" class="status" hidden></p>
+            <div id="sections"></div>
+          </div>
         </div>
-        <p id="empty" class="status" hidden>目前沒有還沒到期的優惠。</p>
-        <p id="status" class="status" hidden></p>
-        <div id="sections"></div>
       </div>
       <noscript><p class="status">需要開啟 JavaScript 才能看還沒到期的優惠。</p></noscript>
     </div>
@@ -769,6 +835,14 @@
     }
 
     function revealTab(tab) {
+      if (window.matchMedia("(min-width: 720px)").matches) {
+        const box = tab.getBoundingClientRect();
+        if (box.height === 0) return;
+        if (box.top < 8 || box.bottom > window.innerHeight - 8) {
+          tab.scrollIntoView({ block: "nearest", inline: "nearest" });
+        }
+        return;
+      }
       const scroller = document.getElementById("chips");
       const tabBox = tab.getBoundingClientRect();
       const box = scroller.getBoundingClientRect();
@@ -899,6 +973,67 @@
       return section;
     }
 
+    function categoryName(deal) {
+      if (!deal || typeof deal !== "object" || deal.category == null) return "";
+      return String(deal.category).trim();
+    }
+
+    function extraTabId(name, used) {
+      let hash = 2166136261;
+      for (let i = 0; i < name.length; i += 1) {
+        hash ^= name.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+      }
+      let id = `cat-x-${(hash >>> 0).toString(36)}`;
+      while (used.has(id)) id += "x";
+      used.add(id);
+      return id;
+    }
+
+    function unknownCategoryNames(deals) {
+      const known = new Set(CATEGORIES.map((category) => category.name));
+      const names = [];
+      const seen = new Set();
+      for (const deal of deals) {
+        const name = categoryName(deal);
+        if (!name || known.has(name) || seen.has(name)) continue;
+        seen.add(name);
+        names.push(name);
+      }
+      return names;
+    }
+
+    const CATEGORY_RELOAD = "savings-category-reload";
+
+    function reloadOnceForUnknownCategories(deals) {
+      // 舊的 index.html 可能被快取，認不得新類別。對不上就重載一次，旗標先寫下，避免迴圈。
+      if (!unknownCategoryNames(deals).length) {
+        try { sessionStorage.removeItem(CATEGORY_RELOAD); }
+        catch (error) { /* 沒有儲存就略過 */ }
+        return false;
+      }
+      try {
+        if (sessionStorage.getItem(CATEGORY_RELOAD) === "1") return false;
+        sessionStorage.setItem(CATEGORY_RELOAD, "1");
+      } catch (error) {
+        return false;
+      }
+      location.reload();
+      return true;
+    }
+
+    function fitCategoryColumn() {
+      const bar = document.querySelector(".chips-bar");
+      const nav = document.getElementById("chips");
+      if (!bar || !nav) return;
+      const wide = window.matchMedia("(min-width: 720px)").matches;
+      nav.setAttribute("aria-orientation", wide ? "vertical" : "horizontal");
+      bar.classList.remove("is-sticky");
+      if (!wide || bar.hidden) return;
+      const room = window.innerHeight - 24;
+      if (bar.scrollHeight > 0 && bar.scrollHeight <= room) bar.classList.add("is-sticky");
+    }
+
     function render(deals) {
       const now = new Date();
       const visible = [];
@@ -917,11 +1052,19 @@
         : `最後更新 — · ${visible.length} 則`;
 
       const groups = new Map(CATEGORIES.map((category) => [category.name, []]));
-      const extras = [];
+      const extraNames = [];
+      const extraGroups = new Map();
       for (const deal of visible) {
-        const name = String(deal.category || "");
-        if (groups.has(name)) groups.get(name).push(deal);
-        else extras.push(deal);
+        const name = categoryName(deal);
+        if (groups.has(name)) {
+          groups.get(name).push(deal);
+          continue;
+        }
+        if (!extraGroups.has(name)) {
+          extraGroups.set(name, []);
+          extraNames.push(name);
+        }
+        extraGroups.get(name).push(deal);
       }
 
       const chips = document.getElementById("chips");
@@ -935,10 +1078,17 @@
         if (!items.length) continue;
         present.push({ category, items });
       }
-      if (extras.length) {
+      const usedIds = new Set(CATEGORIES.map((category) => category.id));
+      for (const name of extraNames) {
+        const label = name || "未分類";
         present.push({
-          category: { name: "其他", id: "cat-extra", className: "", icon: "icon-card" },
-          items: extras,
+          category: {
+            name: label,
+            id: extraTabId(name, usedIds),
+            className: "cat-generic",
+            icon: "icon-generic",
+          },
+          items: extraGroups.get(name),
         });
       }
 
@@ -950,6 +1100,8 @@
       document.querySelector(".chips-bar").hidden = present.length === 0;
       document.getElementById("empty").hidden = present.length !== 0;
       if (present.length) applyTab(tabIdFromHash());
+      fitCategoryColumn();
+      requestAnimationFrame(fitCategoryColumn);
     }
 
     async function loadDeals() {
@@ -960,6 +1112,7 @@
         if (!response.ok) throw new Error(String(response.status));
         const data = await response.json();
         if (!Array.isArray(data)) throw new Error("format");
+        if (reloadOnceForUnknownCategories(data)) return;
         render(data);
       } catch (error) {
         status.hidden = false;
@@ -1029,8 +1182,8 @@
       const index = tabs.indexOf(document.activeElement);
       if (index < 0) return;
       let nextIndex = null;
-      if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
-      else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") nextIndex = (index + 1) % tabs.length;
+      else if (event.key === "ArrowLeft" || event.key === "ArrowUp") nextIndex = (index - 1 + tabs.length) % tabs.length;
       else if (event.key === "Home") nextIndex = 0;
       else if (event.key === "End") nextIndex = tabs.length - 1;
       if (nextIndex == null) return;
@@ -1041,6 +1194,7 @@
     });
     window.addEventListener("hashchange", () => applyTab(tabIdFromHash()));
     window.addEventListener("popstate", () => applyTab(tabIdFromHash()));
+    window.addEventListener("resize", fitCategoryColumn);
 
     const gateForm = document.getElementById("gate-form");
     gateForm.addEventListener("submit", async (event) => {
