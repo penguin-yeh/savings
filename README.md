@@ -4,7 +4,7 @@
 
 GitHub Pages 從 `main` 根目錄提供這個網站：<https://penguin-yeh.github.io/savings/>
 
-類別順序：AI 免費額度、電商檔期、居家生活、吃喝、軟體訂閱、保健／海外、刷卡回饋。`保健／海外` 的斜線是全形 `／`。
+類別順序：AI 免費額度、電商檔期、居家生活、吃喝、軟體訂閱、保健／海外、刷卡回饋、網友推薦。`保健／海外` 的斜線是全形 `／`。網友推薦只放社群上一般人自發在推的商品、店家或優惠，廣告、業配、品牌帳號與分潤文不要放進來。
 
 **X Free Credits Finder** 和其他 bot 用 `scripts/deals.py` 維護清單。不要手改 `deals.json`。
 
@@ -37,7 +37,8 @@ python3 -m http.server 8080
 | 欄位 | 說明 |
 |---|---|
 | `id` | 穩定的英數 id。同一網址可以有不同 id |
-| `category` | 上面七個類別之一 |
+| `category` | 上面八個類別之一 |
+| `source` | 可省略。來源標籤，例如 `Threads`、`PTT`。有寫才會出現在卡片上，小字、不影響舊資料 |
 | `title` | 標題 |
 | `note` | 說明。可以寫 `[文字](https://網址)`，頁面會變成連結 |
 | `href` | 這則優惠的網址 |
@@ -74,6 +75,20 @@ python3 scripts/deals.py add \
 ```
 
 有鐘點就寫台北時間的 ISO，例如 `--expires 2026-11-26T02:00:00+08:00`。`--expires null` 會把期限清掉。
+
+來源標籤可寫可不寫。沒有 `--source` 的舊資料維持原樣，頁面也不會多畫一塊：
+
+```bash
+python3 scripts/deals.py add \
+  --id hilife-taro-pudding \
+  --category "網友推薦" \
+  --title "萊爾富芋見愛情昏了頭布丁" \
+  --source "PTT" \
+  --note "PTT CVS 板 11/12 有人給 100 分，之後幾天留言說芋頭味很濃、像芋泥奶酪。偏甜，約 45 元。" \
+  --href "https://www.ptt.cc/bbs/CVS/M.1794450834.A.507.html"
+```
+
+`--source ""` 或 `--source null` 會把標籤清掉。省略 `--source` 則不改。
 
 不寫 `--id` 也可以新增。指令會依標題和網址產生 id，並印出 `新增 <id>`。
 
