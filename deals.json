@@ -27,6 +27,15 @@
     "added": "2026-11-25T01:50:00+08:00"
   },
   {
+    "id": "ccode-free-10-monthly",
+    "category": "AI 免費額度",
+    "title": "CCode 免費方案每月 $10 AI 額度",
+    "note": "用 GitHub 註冊或綁定即可，免信用卡；每月 $10 可用 Kimi K3.1 Pro、GLM 5.3 等 6 個開源模型（約 650–700 次請求）",
+    "href": "https://ccode.si/docs/plans/free-plan",
+    "expires": null,
+    "added": "2026-11-29T08:20:13+08:00"
+  },
+  {
     "id": "momo-bf",
     "category": "電商檔期",
     "title": "momo 黑五購物節",
@@ -135,15 +144,6 @@
     "added": "2026-11-25T08:20:55+08:00"
   },
   {
-    "id": "hilife-coffee-11for11",
-    "category": "吃喝",
-    "title": "萊爾富會員咖啡買 11 送 11",
-    "note": "11/26–11/28，Hi-Life VIP App 會員限定，大杯特濃美式／特濃拿鐵／台茶18歐蕾／抹茶歐蕾買 11 送 11（整組原價 1,210–1,540 元），每人每日限 2 組，整買零取可跨店分次領，兌換期限至 2027/2/28。",
-    "href": "https://www.ettoday.net/news/20261125/3278038.htm",
-    "expires": "2026-11-28T23:59:00+08:00",
-    "added": "2026-11-26T08:15:06+08:00"
-  },
-  {
     "id": "familymart-kangkang5-1127",
     "category": "吃喝",
     "title": "全家「康康5」咖啡第 2 杯 10 元＋投票日特大杯 39 元",
@@ -162,13 +162,22 @@
     "added": "2026-11-27T08:14:59+08:00"
   },
   {
-    "id": "tradingview-bf",
-    "category": "軟體訂閱",
-    "title": "TradingView 年繳送 1 個月",
-    "note": "網頁版購買才有，記得關自動續訂",
-    "href": "https://tw.tradingview.com/black-friday/",
-    "expires": "2026-11-28T16:00:00+08:00",
-    "added": "2026-11-25T01:50:00+08:00"
+    "id": "mcd-app-drink-bogo-dec",
+    "category": "吃喝",
+    "title": "麥當勞 APP 中杯飲料天天買一送一",
+    "note": "麥當勞 APP 優惠券，中杯可樂／雪碧／檸檬風味紅茶單點買一送一至 12/15；歡樂送首購中薯買一送一至 12/26",
+    "href": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
+    "expires": "2026-12-15T23:59:00+08:00",
+    "added": "2026-11-29T08:20:13+08:00"
+  },
+  {
+    "id": "familymart-breakfast-39-1208",
+    "category": "吃喝",
+    "title": "全家早餐組合 茶葉蛋 2 顆＋小杯熱美式 39 元",
+    "note": "換小杯熱拿鐵 49 元，至 12/8",
+    "href": "https://supertaste.tvbs.com.tw/pack/362621",
+    "expires": "2026-12-08T23:59:00+08:00",
+    "added": "2026-11-29T08:20:13+08:00"
   },
   {
     "id": "surfshark-bf",
@@ -259,6 +268,24 @@
     "href": "https://www.grammarly.com/black-friday",
     "expires": null,
     "added": "2026-11-28T08:22:36+08:00"
+  },
+  {
+    "id": "otter-bf-annual-half",
+    "category": "軟體訂閱",
+    "title": "Otter.ai 年繳方案 5 折",
+    "note": "Pro 年繳輸入 BANBF26PROA50OFF、Business 年繳輸入 BANBF26BIZA50OFF，官網未標截止日",
+    "href": "https://otter.ai/pricing",
+    "expires": null,
+    "added": "2026-11-29T08:20:13+08:00"
+  },
+  {
+    "id": "steam-free-ruins-apocalypse",
+    "category": "軟體訂閱",
+    "title": "Steam 限免《Ruins To Fortress》＋《I Missed the Apocalypse》",
+    "note": "改收費前加入帳戶即永久保留；Ruins To Fortress 至 12/15，I Missed the Apocalypse 至 2027/1/12（無繁中）",
+    "href": "https://free.com.tw/free-games-giveaway/",
+    "expires": "2026-12-15T23:59:00+08:00",
+    "added": "2026-11-29T08:20:13+08:00"
   },
   {
     "id": "iherb-bfcm-30",
