@@ -22,6 +22,7 @@ CATEGORIES = (
     "軟體訂閱",
     "保健／海外",
     "刷卡回饋",
+    "網友推薦",
 )
 
 TZ = ZoneInfo("Asia/Taipei")
@@ -118,6 +119,22 @@ def clean_href(value):
     return href
 
 
+def clean_source(value):
+    """可選的來源標籤。空字串表示清掉；UNSET 表示這次不改。"""
+    if value is UNSET:
+        return UNSET
+    if value is None:
+        return ""
+    text = re.sub(r"\s+", " ", str(value).strip())
+    if text.lower() in {"", "null", "none"}:
+        return ""
+    if len(text) > 24:
+        raise SystemExit("source 最多 24 個字")
+    if "<" in text or ">" in text:
+        raise SystemExit("source 不可含 < 或 >")
+    return text
+
+
 def normalize(item):
     if not isinstance(item, dict):
         raise SystemExit("deals.json 含有不是物件的項目")
@@ -136,6 +153,15 @@ def normalize(item):
     for key, extra in item.items():
         if key not in deal:
             deal[key] = extra
+    source = deal.get("source")
+    if source is None:
+        deal.pop("source", None)
+    else:
+        source_text = re.sub(r"\s+", " ", str(source).strip())
+        if source_text and source_text.lower() not in {"null", "none"}:
+            deal["source"] = source_text
+        else:
+            deal.pop("source", None)
     return deal
 
 
@@ -208,7 +234,7 @@ def make_id(title, href, deals):
     return candidate
 
 
-def apply_add(deals, *, deal_id, category, title, note, href, expires, now):
+def apply_add(deals, *, deal_id, category, title, note, href, expires, source, now):
     """依 id 更新；沒有 id 時依唯一的 href 更新；否則新增。
 
     有帶 id 但找不到時一律新增，就算 href 已經被別筆使用。
@@ -230,6 +256,7 @@ def apply_add(deals, *, deal_id, category, title, note, href, expires, now):
         href = clean_href(href)
     if note is not None:
         note = str(note)
+    source = clean_source(source)
 
     index = index_by_id(deals, deal_id) if deal_id else None
     if index is None and not deal_id:
@@ -257,6 +284,8 @@ def apply_add(deals, *, deal_id, category, title, note, href, expires, now):
                 "added": format_added(now),
             }
         )
+        if source not in (UNSET, ""):
+            deals[-1]["source"] = source
         return "added", new_id
 
     deal = deals[index]
@@ -270,6 +299,11 @@ def apply_add(deals, *, deal_id, category, title, note, href, expires, now):
         deal["href"] = href
     if expires is not UNSET:
         deal["expires"] = expires
+    if source is not UNSET:
+        if source:
+            deal["source"] = source
+        else:
+            deal.pop("source", None)
     return "updated", deal["id"]
 
 
@@ -321,10 +355,15 @@ def build_parser():
 
     add = sub.add_parser("add", help="新增，或依 id／唯一 href 更新")
     add.add_argument("--id", help="穩定 id。已存在就更新；不存在就新增")
-    add.add_argument("--category", choices=CATEGORIES, help="類別，必須是固定的七個之一")
+    add.add_argument("--category", choices=CATEGORIES, help="類別，必須是固定清單裡的一個")
     add.add_argument("--title", help="標題")
     add.add_argument("--note", default=None, help="說明。可含 [文字](https://...) 連結")
     add.add_argument("--href", help="優惠網址")
+    add.add_argument(
+        "--source",
+        default=UNSET,
+        help="可省略的來源標籤，例如 Threads。空白或 null 會清掉；省略表示不改",
+    )
     add.add_argument(
         "--expires",
         default=UNSET,
@@ -355,6 +394,7 @@ def main(argv=None):
             note=args.note,
             href=args.href,
             expires=args.expires,
+            source=args.source,
             now=now,
         )
         save_deals(deals)
