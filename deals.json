@@ -36,42 +36,6 @@
     "added": "2026-11-29T08:20:13+08:00"
   },
   {
-    "id": "momo-bf",
-    "category": "電商檔期",
-    "title": "momo 黑五購物節",
-    "note": "每晚 21:00–23:59 滿額登記送 mo 點，超取滿 290 免運",
-    "href": "https://www.momoshop.com.tw/edm/cmmedm.jsp?lpn=O7BnxyFfXGw&n=1",
-    "expires": "2026-11-30",
-    "added": "2026-11-25T01:50:00+08:00"
-  },
-  {
-    "id": "pinkoi-bf",
-    "category": "電商檔期",
-    "title": "Pinkoi 黑五 App 滿 3,200 折 200",
-    "note": "App 結帳選活動優惠折抵，每帳號 1 次",
-    "href": "https://pinkoi.zendesk.com/hc/zh-tw/articles/64286975807129",
-    "expires": "2026-11-30T23:59:00+08:00",
-    "added": "2026-11-25T01:50:00+08:00"
-  },
-  {
-    "id": "yahoo-bf",
-    "category": "電商檔期",
-    "title": "Yahoo購物中心黑五購物節",
-    "note": "11/23–11/30；大家電最高折 600、小家電 300、鞋包 200、婦幼 100 分類券（分類券限用至 11/27）；永豐分期滿 13,000 送 1,300、滿 30,000 送 3,000 刷卡金",
-    "href": "https://tw.buy.yahoo.com/coupons",
-    "expires": "2026-11-30T23:59:00+08:00",
-    "added": "2026-11-25T08:20:55+08:00"
-  },
-  {
-    "id": "uni-prosperity-black-friday",
-    "category": "電商檔期",
-    "title": "萬家福線上購物 超級黑五（新會員送 $600 購物金）",
-    "note": "11/20–11/30。天天到領券中心領 $150 購物金（每人每天 1 張）；下單指定品送 $200 券（滿 $2,500 可折，訂單用過券就不送）。新會員註冊並完成手機認證送 $600 購物金（1 張滿 $1,000 折 $300＋3 張滿 $1,000 折 $100）＋2 張宅配滿 $499 免運券，券效期 30 天。",
-    "href": "https://events.uni-prosperity.com.tw/ec-blackfriday202611/index.html",
-    "expires": "2026-11-30T23:59:00+08:00",
-    "added": "2026-11-27T08:14:59+08:00"
-  },
-  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -108,15 +72,6 @@
     "added": "2026-11-25T01:50:00+08:00"
   },
   {
-    "id": "ikea-family",
-    "category": "居家生活",
-    "title": "IKEA Family 年終快閃 家飾 9 折",
-    "note": "限宜家卡友、實體門市現貨",
-    "href": "https://www.ikea.com.tw/zh/family/year-end-sale",
-    "expires": "2026-11-30",
-    "added": "2026-11-25T01:50:00+08:00"
-  },
-  {
     "id": "pxmart-anniversary",
     "category": "居家生活",
     "title": "全聯超級週年慶",
@@ -135,13 +90,13 @@
     "added": "2026-11-30T08:14:28+08:00"
   },
   {
-    "id": "seven-eleven-bf",
-    "category": "吃喝",
-    "title": "7-11 黑五寄杯 520 元組合",
-    "note": "OPENPOINT App 行動隨時取，限量售完為止",
-    "href": "https://www.nownews.com/news/6894967",
-    "expires": "2026-11-30",
-    "added": "2026-11-25T01:50:00+08:00"
+    "id": "ikea-family-points-1206",
+    "category": "居家生活",
+    "title": "IKEA 宜家卡友集點：$10 換人氣小物、滿 6,000 點送 $500 抵用券",
+    "note": "宜家卡友消費 1 元集 1 點（餐廳、超市、家具家飾皆累計）。滿 1,000 點送個性化藍袋＋20 款精選商品（原價最高 $249）$10 帶回家；滿 6,000 點送 $500 商品抵用券。贈品數量有限。",
+    "href": "https://www.findcoupon.tw/news-21660.htm",
+    "expires": "2026-12-06T23:59:00+08:00",
+    "added": "2026-12-01T08:18:11+08:00"
   },
   {
     "id": "hilife-coffee-bogo",
@@ -151,15 +106,6 @@
     "href": "https://www.nownews.com/news/6894967",
     "expires": "2026-12-08",
     "added": "2026-11-25T02:03:59+08:00"
-  },
-  {
-    "id": "kfc-tart-50541",
-    "category": "吃喝",
-    "title": "肯德基原味蛋撻買 6 送 6",
-    "note": "優惠代碼 50541，12 顆 294 元（原價 588）；11/17–11/30",
-    "href": "https://supertaste.tvbs.com.tw/offers/14539",
-    "expires": "2026-11-30T23:59:00+08:00",
-    "added": "2026-11-25T08:20:55+08:00"
   },
   {
     "id": "familymart-kangkang5-1127",
@@ -205,6 +151,33 @@
     "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1795965286.A.872.html",
     "expires": "2026-12-10T23:59:00+08:00",
     "added": "2026-11-30T08:14:28+08:00"
+  },
+  {
+    "id": "seven-cityprima-buy7get7-1203",
+    "category": "吃喝",
+    "title": "7-11 CITY PRIMA 精品咖啡買 7 送 7",
+    "note": "OPENPOINT 行動隨時取 APP「犒賞日」，大杯精品美式、精品拿鐵、精品馥芮白同品項買 7 送 7；美式限量 5 萬組、拿鐵與馥芮白各 3 萬組，每會員限購 4 組，兌換期限至 2027/2/28，限精品咖啡門市兌領，售完為止。",
+    "href": "https://www.ettoday.net/news/20261201/3280979.htm",
+    "expires": "2026-12-03T23:59:00+08:00",
+    "added": "2026-12-01T08:18:11+08:00"
+  },
+  {
+    "id": "familymart-autumn-latte-bogo-1202",
+    "category": "吃喝",
+    "title": "全家大單品美式／拿鐵買 1 送 1",
+    "note": "先到全家 APP「優惠趣」領券，大單品美式（原價 100 元）、大單品拿鐵（原價 110 元）同品項買 1 送 1，兌換期限至 12/4；另有冰磚拿鐵單杯 49 元等「9是秋厚飲」特價至 12/2。",
+    "href": "https://www.ettoday.net/news/20261201/3280979.htm",
+    "expires": "2026-12-02T23:59:00+08:00",
+    "added": "2026-12-01T08:18:11+08:00"
+  },
+  {
+    "id": "ipass-sushiexpress-299-50-dec",
+    "category": "吃喝",
+    "title": "iPASS MONEY 爭鮮滿 299 回饋 50 元",
+    "note": "在 iPASS MONEY APP 輸入優惠券代碼「到爭鮮吃一波」領券，到爭鮮迴轉壽司／爭鮮PLUS／定食8／爭鮮gogo 等指定門市用 iPASS MONEY 付款單筆滿 299 元，回饋 50 元儲值金。",
+    "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1796057704.A.E7E.html",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-01T08:18:11+08:00"
   },
   {
     "id": "surfshark-bf",
@@ -270,24 +243,6 @@
     "added": "2026-11-27T08:14:59+08:00"
   },
   {
-    "id": "gog-dead-age-2",
-    "category": "軟體訂閱",
-    "title": "GOG 免費領《屍變紀元 2》Dead Age 2",
-    "note": "登入 GOG 帳號領取即永久入庫，台灣時間 11/30 晚上 10 點截止。",
-    "href": "https://www.gog.com/en/news/gog_black_friday_claim_your_free_copy_of_dead_age_2",
-    "expires": "2026-11-30T22:00:00+08:00",
-    "added": "2026-11-28T08:22:36+08:00"
-  },
-  {
-    "id": "suno-bf-annual-30",
-    "category": "軟體訂閱",
-    "title": "Suno 年繳方案首年 7 折",
-    "note": "網頁版年繳 Pro／Premier 首年 30% off（Pro 首年 $67.20，之後 $96/年續約）；App 內購不適用。",
-    "href": "https://help.suno.com/en/articles/14878337",
-    "expires": "2026-11-30T23:59:00+08:00",
-    "added": "2026-11-28T08:22:36+08:00"
-  },
-  {
     "id": "grammarly-pro-bf-half",
     "category": "軟體訂閱",
     "title": "Grammarly Pro 黑五首期 5 折",
@@ -324,15 +279,6 @@
     "added": "2026-11-28T08:22:36+08:00"
   },
   {
-    "id": "card-bf-roundup",
-    "category": "刷卡回饋",
-    "title": "momo 黑五銀行加碼",
-    "note": "富邦、玉山、永豐、國泰、星展，多數要先登錄",
-    "href": "https://news.tvbs.com.tw/life/4053450",
-    "expires": "2026-11-30",
-    "added": "2026-11-25T01:50:00+08:00"
-  },
-  {
     "id": "esun-icashpay-plus-6pct-dec",
     "category": "刷卡回饋",
     "title": "玉山卡綁全盈+PAY 全通路 6% e point",
@@ -340,6 +286,15 @@
     "href": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=8053",
     "expires": null,
     "added": "2026-11-30T08:14:28+08:00"
+  },
+  {
+    "id": "ipass-711-999-100-1206",
+    "category": "刷卡回饋",
+    "title": "7-11 用 iPASS MONEY 付款每滿 999 折 100",
+    "note": "7-ELEVEN 聖誕購物節，用 iPASS MONEY APP 付款每滿 999 元現折 100 元，12/1–12/6。",
+    "href": "https://web.i-pass.com.tw/Preferential",
+    "expires": "2026-12-06T23:59:00+08:00",
+    "added": "2026-12-01T08:18:11+08:00"
   },
   {
     "id": "dcard-tiger-neck",
