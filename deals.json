@@ -45,6 +45,24 @@
     "added": "2026-12-02T08:19:08+08:00"
   },
   {
+    "id": "encore-google-ai-pro-10",
+    "category": "AI 免費額度",
+    "title": "Encore 抽 10 份 Google AI Pro 訂閱",
+    "note": "追蹤 @encoredotdev 並在貼文下留言即可參加，開發工具官方帳號慶祝 5,000 追蹤，未寫截止日",
+    "href": "https://x.com/encoredotdev/status/2128095180179882388",
+    "expires": null,
+    "added": "2026-12-03T08:21:07+08:00"
+  },
+  {
+    "id": "gemini-tasks-free-expand",
+    "category": "AI 免費額度",
+    "title": "Gemini「Tasks」背景任務功能免費擴大開放",
+    "note": "Gemini 官方宣布免費開放給 190 個國家／地區的符合資格用戶，可讓 Gemini 在背景幫你處理事情；實際是否已開放依帳號而定",
+    "href": "https://x.com/GeminiApp/status/2128202754875441383",
+    "expires": null,
+    "added": "2026-12-03T08:21:07+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -171,15 +189,6 @@
     "added": "2026-12-01T08:18:11+08:00"
   },
   {
-    "id": "familymart-autumn-latte-bogo-1202",
-    "category": "吃喝",
-    "title": "全家大單品美式／拿鐵買 1 送 1",
-    "note": "先到全家 APP「優惠趣」領券，大單品美式（原價 100 元）、大單品拿鐵（原價 110 元）同品項買 1 送 1，兌換期限至 12/4；另有冰磚拿鐵單杯 49 元等「9是秋厚飲」特價至 12/2。",
-    "href": "https://www.ettoday.net/news/20261201/3280979.htm",
-    "expires": "2026-12-02T23:59:00+08:00",
-    "added": "2026-12-01T08:18:11+08:00"
-  },
-  {
     "id": "ipass-sushiexpress-299-50-dec",
     "category": "吃喝",
     "title": "iPASS MONEY 爭鮮滿 299 回饋 50 元",
@@ -196,6 +205,33 @@
     "href": "https://pixcdn.tw/quanlian-coffee-capacity/",
     "expires": "2026-12-31T23:59:00+08:00",
     "added": "2026-12-02T08:19:08+08:00"
+  },
+  {
+    "id": "familymart-bogo-1204-1208",
+    "category": "吃喝",
+    "title": "全家 12/4–12/8 指定商品買一送一、金萱二十七買二送二",
+    "note": "立頓熱帶水果氣泡茶、紅豆薏仁水、可口可樂纖維+、曠世奇派提拉米蘇雪糕、辛香菇杯麵等買一送一；週一至週四累積消費滿 500 元，週日送 50 元購物金",
+    "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1796234552.A.02A.html",
+    "expires": "2026-12-08T23:59:00+08:00",
+    "added": "2026-12-03T08:21:07+08:00"
+  },
+  {
+    "id": "coco-pearl-milk-tea-39-dec",
+    "category": "吃喝",
+    "title": "CoCo 都可 大杯珍奶 39 元、芒果綠茶 29 元",
+    "note": "12 月整月，限門市臨櫃或「都可訂」，外送不適用，商場及部分門市除外",
+    "href": "https://travel.udn.com/travel/story/7186/9912809",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-03T08:21:07+08:00"
+  },
+  {
+    "id": "sanshang-anniversary-1208-1216",
+    "category": "吃喝",
+    "title": "三商巧福週年慶 原汁牛肉麵／紅燒排骨飯 119 元",
+    "note": "12/8–12/16，加中杯飲料 145 元；12/8–12/10 姓名有「福」字出示證件送滷香排骨，外送與部分交流道門市不適用",
+    "href": "https://www.3375.com.tw/Info/NewsDetail/dd12c48161b448b3a8475af0a43de99e",
+    "expires": "2026-12-16T23:59:00+08:00",
+    "added": "2026-12-03T08:21:07+08:00"
   },
   {
     "id": "nordvpn-black-friday",
@@ -259,15 +295,6 @@
     "href": "https://free.com.tw/free-games-giveaway/",
     "expires": "2026-12-15T23:59:00+08:00",
     "added": "2026-11-29T08:20:13+08:00"
-  },
-  {
-    "id": "iherb-bfcm-30",
-    "category": "保健／海外",
-    "title": "iHerb 黑五第二波最高 7 折（BFCMAPAC30）",
-    "note": "結帳輸入 BFCMAPAC30，指定商品最高 30% off，折幅以商品頁與結帳顯示為準；台灣可直送。",
-    "href": "https://tw.iherb.com/c/nov-deals",
-    "expires": "2026-12-03T02:00:00+08:00",
-    "added": "2026-11-28T08:22:36+08:00"
   },
   {
     "id": "esun-icashpay-plus-6pct-dec",
