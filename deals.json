@@ -72,6 +72,24 @@
     "added": "2026-12-04T08:23:03+08:00"
   },
   {
+    "id": "flowith-minimax-m4-credits",
+    "category": "AI 免費額度",
+    "title": "Flowith 上線 MiniMax M4：轉推＋留言送免費額度",
+    "note": "Flowith 官方帳號（3 萬追蹤）宣布 MiniMax M4 上線，轉推並留言就私訊送免費額度，額度未說明",
+    "href": "https://x.com/flowith/status/2128854692486926566",
+    "expires": null,
+    "added": "2026-12-05T08:22:03+08:00"
+  },
+  {
+    "id": "formas-anniversary-5000-credits",
+    "category": "AI 免費額度",
+    "title": "FORMAS 週年抽 200 人各 5,000 點額度",
+    "note": "全球可參加、免費帳號即可：用 FORMAS 做圖發文標記 @formas.ai 並分享活動貼文，再填表單投件；12/7 起開放",
+    "href": "https://www.formas.ai/blog/formas-turns-one-we-re-giving-away-1-million-credits",
+    "expires": "2026-12-21T07:59:00+08:00",
+    "added": "2026-12-05T08:22:03+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -142,6 +160,15 @@
     "href": "https://www.costco.com.tw/medias/sys_master/pdf/hd6/he1/521036372246558.pdf",
     "expires": "2026-12-20T23:59:00+08:00",
     "added": "2026-12-04T08:23:03+08:00"
+  },
+  {
+    "id": "pxmart-lifewill-bogo-1217",
+    "category": "居家生活",
+    "title": "全聯生活誌買一送一：衛生紙、廚房紙巾、拌麵等",
+    "note": "春風抽取衛生紙 2 串 176 元、維達廚房紙巾 2 串 158 元、可麗舒 2 串 289 元、Tempo 紙手帕任 2 組 134 元，另有多款拌麵泡麵",
+    "href": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%E5%A4%A7%E9%9B%86%E5%90%88",
+    "expires": "2026-12-17T23:59:00+08:00",
+    "added": "2026-12-05T08:22:03+08:00"
   },
   {
     "id": "hilife-coffee-bogo",
@@ -252,6 +279,15 @@
     "added": "2026-12-04T08:23:03+08:00"
   },
   {
+    "id": "familymart-coffee-2nd-10-1208",
+    "category": "吃喝",
+    "title": "全家大杯特濃美式／拿鐵、厚奶拿鐵第 2 杯 10 元",
+    "note": "門市與 APP 皆可，同品項第二杯 10 元，特大杯仙女醇奶茶也適用；冰熱任選",
+    "href": "https://www.walkerland.com.tw/subject/view/425880",
+    "expires": "2026-12-08T23:59:00+08:00",
+    "added": "2026-12-05T08:22:03+08:00"
+  },
+  {
     "id": "nordvpn-black-friday",
     "category": "軟體訂閱",
     "title": "NordVPN 黑五 2 年方案",
@@ -268,15 +304,6 @@
     "href": "https://blog.mozilla.org/en/firefox/built-in-vpn-unlimited-data/",
     "expires": "2027-01-31",
     "added": "2026-11-25T08:20:54+08:00"
-  },
-  {
-    "id": "canva-pro-bf-half",
-    "category": "軟體訂閱",
-    "title": "Canva Pro 前 3 個月半價",
-    "note": "黑五月繳方案前 3 個月每月約 225 元（原價 450 元），之後恢復原價自動續訂，記得不用就取消。",
-    "href": "https://www.balloonconan.com/blog/ai-subscription-black-friday-2026-23",
-    "expires": "2026-12-04",
-    "added": "2026-11-26T08:15:06+08:00"
   },
   {
     "id": "grammarly-pro-bf-half",
