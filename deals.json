@@ -90,6 +90,15 @@
     "added": "2026-12-05T08:22:03+08:00"
   },
   {
+    "id": "grok-for-builders",
+    "category": "AI 免費額度",
+    "title": "xAI「Grok for Builders」申請制送 Grok Ultra",
+    "note": "xAI 12/4 推出開發者計畫，申請通過就送 Grok Ultra 會員（官方標價約每月 US$200），含 Grok Build、Grok API、Grok Bot 等額度與新功能搶先用。到 [grok.com/builders](https://grok.com/builders) 登入填資料，附 GitHub 和作品連結，滾動審核；官方沒公布名額與期限。來源：[Tesla North](https://teslanorth.com/2026/12/05/grok-for-builders-ultra-early-access/)。",
+    "href": "https://grok.com/builders",
+    "expires": null,
+    "added": "2026-12-06T08:21:23+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -288,6 +297,15 @@
     "added": "2026-12-05T08:22:03+08:00"
   },
   {
+    "id": "mos-big-milk-tea-buy12get12",
+    "category": "吃喝",
+    "title": "摩斯大冰奶 買 12 送 12（一杯約 30 元）",
+    "note": "MOS Order APP 買 12 送 12，平均一杯約 30 元，用鮮乳不是奶精；24 杯需在約 4 月底前兌換完。PTT 省錢板 12/5 情報。",
+    "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1796427969.A.5F6.html",
+    "expires": null,
+    "added": "2026-12-06T08:21:24+08:00"
+  },
+  {
     "id": "nordvpn-black-friday",
     "category": "軟體訂閱",
     "title": "NordVPN 黑五 2 年方案",
@@ -342,6 +360,15 @@
     "added": "2026-12-04T08:23:03+08:00"
   },
   {
+    "id": "elevenlabs-starter-1usd-1215",
+    "category": "軟體訂閱",
+    "title": "ElevenLabs Starter 方案首月 US$1",
+    "note": "AI 語音／配音工具 ElevenLabs 月繳 Starter 首月 US$1，之後每月 US$6；Creator 首月 US$11。每人限用一次，官網標示到 12/15。不用要記得取消。",
+    "href": "https://elevenlabs.io/pricing",
+    "expires": "2026-12-15T23:59:00+08:00",
+    "added": "2026-12-06T08:21:23+08:00"
+  },
+  {
     "id": "esun-icashpay-plus-6pct-dec",
     "category": "刷卡回饋",
     "title": "玉山卡綁全盈+PAY 全通路 6% e point",
@@ -358,6 +385,15 @@
     "href": "https://web.i-pass.com.tw/Preferential",
     "expires": "2026-12-06T23:59:00+08:00",
     "added": "2026-12-01T08:18:11+08:00"
+  },
+  {
+    "id": "esun-momo-double12-6pct",
+    "category": "刷卡回饋",
+    "title": "玉山卡 momo 雙12 全站加碼 6% mo幣",
+    "note": "12/1–12/31 在 momo 刷玉山信用卡全站加碼 6% mo幣，每歸戶上限 500（約刷 8,333 元封頂），一次付清或分期都算，須事先登錄、限量 3,000 名額滿為止；LINE Pay／街口等電子錢包不算，Apple Pay／Google Pay 綁玉山卡可。另有分期滿額送 e point 檔次。官方活動頁：[momo](https://www.momoshop.com.tw/edm/cmmedm.jsp?lpn=O7w4p82iPsO)。",
+    "href": "https://finfin.tw/financial-products/esun-card-double-12-online-shopping-december-2026",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-06T08:21:24+08:00"
   },
   {
     "id": "dcard-tiger-neck",
