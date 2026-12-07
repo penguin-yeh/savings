@@ -99,6 +99,24 @@
     "added": "2026-12-06T08:21:23+08:00"
   },
   {
+    "id": "archil-holiday-hackathon-100",
+    "category": "AI 免費額度",
+    "title": "Archil Holiday Hackathon：報名送 US$100 額度",
+    "note": "用 GitHub 或 Google 登入報名即送 US$100 Archil 額度（效期一個月），免費參加，12/14 截止提交，可抽 Mac mini 等獎品。",
+    "href": "https://archil.com/holiday-hackathon",
+    "expires": "2026-12-14T23:59:00+08:00",
+    "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
+    "id": "nebius-builder-program-credits",
+    "category": "AI 免費額度",
+    "title": "Nebius AI Builder Program：免費領合作額度",
+    "note": "免費加入，可領 Tavily 搜尋 US$25（免綁卡、最長 90 天）及 Toloka／Tendem 新用戶各 US$50 等合作額度，另有免費 agent 課程；額度依資格與名額。",
+    "href": "https://dev.nebius.com/builders",
+    "expires": null,
+    "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -126,13 +144,13 @@
     "added": "2026-12-02T08:19:08+08:00"
   },
   {
-    "id": "costco-bf",
-    "category": "居家生活",
-    "title": "好市多黑色購物節",
-    "note": "賣場至 12/6，線上至 11/29，11/27 線上滿 8,800 折 880",
-    "href": "https://www.costco.com.tw/blackfriday",
-    "expires": "2026-12-06",
-    "added": "2026-11-25T01:50:00+08:00"
+    "id": "shopee-1212-12pct-coupon",
+    "category": "電商檔期",
+    "title": "蝦皮雙12 全站 12 折券：滿 1,000 最高折 880",
+    "note": "滿 1,000 元最高折 880 元。開放使用時段：12/7–12/10 每晚 20:00、12/11 20:00–23:00 整點、12/12 00:00 及 15:00–23:00 整點，12/13–14 另有限量時段。生日賓果至 12/9，連 3 線可得 12/12 限用全站 999 元券（限量）。",
+    "href": "https://www.storm.mg/article/11188237",
+    "expires": "2026-12-14T23:59:00+08:00",
+    "added": "2026-12-07T08:17:11+08:00"
   },
   {
     "id": "carrefour-yearend-200-90",
@@ -142,15 +160,6 @@
     "href": "https://dealradar.tw/deals/U27dd7d8a",
     "expires": "2026-12-28",
     "added": "2026-11-30T08:14:28+08:00"
-  },
-  {
-    "id": "ikea-family-points-1206",
-    "category": "居家生活",
-    "title": "IKEA 宜家卡友集點：$10 換人氣小物、滿 6,000 點送 $500 抵用券",
-    "note": "宜家卡友消費 1 元集 1 點（餐廳、超市、家具家飾皆累計）。滿 1,000 點送個性化藍袋＋20 款精選商品（原價最高 $249）$10 帶回家；滿 6,000 點送 $500 商品抵用券。贈品數量有限。",
-    "href": "https://www.findcoupon.tw/news-21660.htm",
-    "expires": "2026-12-06T23:59:00+08:00",
-    "added": "2026-12-01T08:18:11+08:00"
   },
   {
     "id": "pxmart-hotpot-fest-1230",
@@ -178,6 +187,15 @@
     "href": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%E5%A4%A7%E9%9B%86%E5%90%88",
     "expires": "2026-12-17T23:59:00+08:00",
     "added": "2026-12-05T08:22:03+08:00"
+  },
+  {
+    "id": "pxmart-tissue-699-100-1217",
+    "category": "居家生活",
+    "title": "全聯生活誌：衛生紙／面紙滿 699 折 100",
+    "note": "12/4–12/17，衛生紙／面紙／廚房紙巾／濕巾滿 699 折 100；三／四層抽取式衛生紙任 3 串送 500 福利點；全店泡麵單筆滿 299 折 30。",
+    "href": "https://www.pxmart.com.tw/campaign/life-will/edm",
+    "expires": "2026-12-17T23:59:00+08:00",
+    "added": "2026-12-07T08:17:11+08:00"
   },
   {
     "id": "hilife-coffee-bogo",
@@ -306,6 +324,24 @@
     "added": "2026-12-06T08:21:24+08:00"
   },
   {
+    "id": "ubereats-hotpot-fest-1215",
+    "category": "吃喝",
+    "title": "Uber Eats 外送火鍋季：聚、青花驕買一送一",
+    "note": "聚「和風昆布雪花豬肉鍋」、青花驕酸辣粉套餐買一送一；全聯火鍋專區滿 699 折 70、指定湯底茶飲買一送一、生鮮 6 折起；王品指定鍋物滿 499 折 50。優惠有限，兌完為止。",
+    "href": "https://www.upmedia.mg/tw/lifestyle/deals/276271",
+    "expires": "2026-12-15T23:59:00+08:00",
+    "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
+    "id": "foodpanda-pandapro-free-pickup-dec",
+    "category": "吃喝",
+    "title": "foodpanda pandapro 會員 12 月外帶自取免費吃",
+    "note": "優惠碼「拉亞請你吃」（至 12/16）、「義起請你吃」（12/8–12/22，NU PASTA）、「吉野家請你吃」（12/16–12/31，牛丼）。非會員 12/31 前用活動連結訂半年 pandapro 600 元送 600 元美食金。",
+    "href": "https://www.upmedia.mg/tw/lifestyle/deals/276271",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
     "id": "nordvpn-black-friday",
     "category": "軟體訂閱",
     "title": "NordVPN 黑五 2 年方案",
@@ -378,15 +414,6 @@
     "added": "2026-11-30T08:14:28+08:00"
   },
   {
-    "id": "ipass-711-999-100-1206",
-    "category": "刷卡回饋",
-    "title": "7-11 用 iPASS MONEY 付款每滿 999 折 100",
-    "note": "7-ELEVEN 聖誕購物節，用 iPASS MONEY APP 付款每滿 999 元現折 100 元，12/1–12/6。",
-    "href": "https://web.i-pass.com.tw/Preferential",
-    "expires": "2026-12-06T23:59:00+08:00",
-    "added": "2026-12-01T08:18:11+08:00"
-  },
-  {
     "id": "esun-momo-double12-6pct",
     "category": "刷卡回饋",
     "title": "玉山卡 momo 雙12 全站加碼 6% mo幣",
@@ -394,6 +421,15 @@
     "href": "https://finfin.tw/financial-products/esun-card-double-12-online-shopping-december-2026",
     "expires": "2026-12-31T23:59:00+08:00",
     "added": "2026-12-06T08:21:24+08:00"
+  },
+  {
+    "id": "starbucks-uniopen-monday-bogo-dec",
+    "category": "刷卡回饋",
+    "title": "星巴克 × 中信 uniopen 聯名卡 12 月每週一買一送一",
+    "note": "門市買兩杯同款大杯（含）以上飲料招待一杯，每人每次最多買二送二；須以 uniopen 實體卡或感應支付單筆全額付款。不含雲朵冰搖、典藏、手沖等，不適用外送／行動預點。大杯美式兩杯約 115 元。",
+    "href": "https://www.nownews.com/news/6898706",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-07T08:17:11+08:00"
   },
   {
     "id": "dcard-tiger-neck",
