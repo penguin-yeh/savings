@@ -198,6 +198,15 @@
     "added": "2026-12-07T08:17:11+08:00"
   },
   {
+    "id": "ikea-family-85off-1230",
+    "category": "居家生活",
+    "title": "IKEA 宜家卡卡友價 85 折起：沙發、餐桌椅、暖被",
+    "note": "12/1–12/30 免費加入宜家卡即可，填充玩具全面 85 折，精選沙發、餐桌椅、暖被／特暖被 85 折起；數量有限。",
+    "href": "https://www.ikea.com.tw/zh/family/offer",
+    "expires": "2026-12-30T23:59:00+08:00",
+    "added": "2026-12-08T08:14:34+08:00"
+  },
+  {
     "id": "hilife-coffee-bogo",
     "category": "吃喝",
     "title": "萊爾富特大杯咖啡買一送一",
@@ -340,6 +349,24 @@
     "href": "https://www.upmedia.mg/tw/lifestyle/deals/276271",
     "expires": "2026-12-31T23:59:00+08:00",
     "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
+    "id": "seven-citytea-buy10get10-1209",
+    "category": "吃喝",
+    "title": "7-11 行動隨時取 CITY TEA 純茶買 10 送 10",
+    "note": "12/7–12/9 OPENPOINT 行動隨時取，黃金蕎麥茶，或琥珀小葉紅茶／梔子花青茶任選買 10 送 10，各限量 3 萬組。",
+    "href": "https://supertaste.tvbs.com.tw/offers/14631",
+    "expires": "2026-12-09T23:59:00+08:00",
+    "added": "2026-12-08T08:14:34+08:00"
+  },
+  {
+    "id": "familymart-americano-bogo-1209",
+    "category": "吃喝",
+    "title": "全家 APP 暖冬喝好康：大杯經典美式買 1 送 1",
+    "note": "12/7–12/9 每天上午 10 點起在全家 APP 購買，兌換至 12/11；冰磚拿鐵、黑糖QQ撞奶單杯 49 元。",
+    "href": "https://www.knews.com.tw/news/EB3A148110516034DA8B9137A3D2DD69",
+    "expires": "2026-12-09T23:59:00+08:00",
+    "added": "2026-12-08T08:14:34+08:00"
   },
   {
     "id": "nordvpn-black-friday",
@@ -489,6 +516,26 @@
     "href": "https://whosrising.com/",
     "expires": null,
     "added": "2026-12-04T08:23:04+08:00",
+    "source": "Threads"
+  },
+  {
+    "id": "pxmart-james-sauerkraut-pot",
+    "category": "網友推薦",
+    "title": "全聯美味堂 × 詹姆士「東北酸菜白肉鍋」179 元",
+    "note": "Threads 網友推爆、之前一上架就被搶空的聯名湯底回歸，加熱即食、酸香開胃；火鍋祭期間（至 12/30）特價 179 元。另有胡椒豬肚雞煲 189 元。",
+    "href": "https://www.walkerland.com.tw/subject/view/425877",
+    "expires": "2026-12-30T23:59:00+08:00",
+    "added": "2026-12-08T08:14:34+08:00",
+    "source": "Threads"
+  },
+  {
+    "id": "pxmart-caozaigui-radish-bun",
+    "category": "網友推薦",
+    "title": "全聯草仔粿蘿蔔絲包",
+    "note": "近 7 天 Threads 上全聯食品討論度第一：外皮軟Q、蘿蔔絲餡飽滿鹹香不過鹹、素食友善；缺點是常常買不到。",
+    "href": "https://whosrising.com/store/pxmart/",
+    "expires": null,
+    "added": "2026-12-08T08:14:34+08:00",
     "source": "Threads"
   }
 ]
