@@ -126,6 +126,15 @@
     "added": "2026-12-09T08:21:08+08:00"
   },
   {
+    "id": "openrouter-muse-ember-11-free",
+    "category": "AI 免費額度",
+    "title": "Meta Muse Ember 1.1 在 OpenRouter 免費呼叫",
+    "note": "Meta 12/8 推出的輕量模型 Muse Ember 1.1（1M context，適合寫程式與 agent 子任務），OpenRouter 有 :free 路由，註冊 OpenRouter 帳號即可用 API 免費呼叫；據 X 上整理，免費期約到 12/15–12/16，之後可能改收費。",
+    "href": "https://openrouter.ai/meta/muse-ember-1.1:free",
+    "expires": "2026-12-15T23:59:00+08:00",
+    "added": "2026-12-10T08:21:07+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -160,6 +169,15 @@
     "href": "https://www.storm.mg/article/11188237",
     "expires": "2026-12-14T23:59:00+08:00",
     "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
+    "id": "pxmart-ec-double12-1217",
+    "category": "電商檔期",
+    "title": "全聯全電商雙12：滿 1,500 折 100、每晚 8–10 點滿千 88 折",
+    "note": "12/10–12/17 全聯全電商單筆滿 1,500 現折 100；每天 20:00–21:59 單筆滿 1,000 享 88 折（最高折 388）。12/12 當天 08:00 起每 2 小時發 88 折券（無門檻、最高折 500、限當天用）；12/11 23:00–12/12 23:59 滿 1,212 再折 122。全支付滿 2,000 登記送 1,200 福利點（每日限量）。箱購衛生紙每滿 699 送 1,000 福利點。",
+    "href": "https://www.nownews.com/news/6899457",
+    "expires": "2026-12-17T23:59:00+08:00",
+    "added": "2026-12-10T08:21:07+08:00"
   },
   {
     "id": "carrefour-yearend-200-90",
@@ -324,24 +342,6 @@
     "added": "2026-12-07T08:17:11+08:00"
   },
   {
-    "id": "seven-citytea-buy10get10-1209",
-    "category": "吃喝",
-    "title": "7-11 行動隨時取 CITY TEA 純茶買 10 送 10",
-    "note": "12/7–12/9 OPENPOINT 行動隨時取，黃金蕎麥茶，或琥珀小葉紅茶／梔子花青茶任選買 10 送 10，各限量 3 萬組。",
-    "href": "https://supertaste.tvbs.com.tw/offers/14631",
-    "expires": "2026-12-09T23:59:00+08:00",
-    "added": "2026-12-08T08:14:34+08:00"
-  },
-  {
-    "id": "familymart-americano-bogo-1209",
-    "category": "吃喝",
-    "title": "全家 APP 暖冬喝好康：大杯經典美式買 1 送 1",
-    "note": "12/7–12/9 每天上午 10 點起在全家 APP 購買，兌換至 12/11；冰磚拿鐵、黑糖QQ撞奶單杯 49 元。",
-    "href": "https://www.knews.com.tw/news/EB3A148110516034DA8B9137A3D2DD69",
-    "expires": "2026-12-09T23:59:00+08:00",
-    "added": "2026-12-08T08:14:34+08:00"
-  },
-  {
     "id": "ubereats-wed-pickup-50-dec",
     "category": "吃喝",
     "title": "Uber Eats 12 月每週三自取五折",
@@ -349,6 +349,15 @@
     "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1796746462.A.406.html",
     "expires": "2026-12-30T23:59:00+08:00",
     "added": "2026-12-09T08:21:08+08:00"
+  },
+  {
+    "id": "simplemart-app-coffee-buy10get12-1212",
+    "category": "吃喝",
+    "title": "美廉社 APP 雙12：特大杯美式買 10 送 12（一杯約 28 元）",
+    "note": "僅 12/12 當天，美廉社 APP 隨買隨取：特大杯經典美式買 10 送 12（約 28 元／杯）、特大杯鮮奶拿鐵買 10 送 12（約 32 元／杯），另有 POCKY 2 盒 66 元等。",
+    "href": "https://www.nownews.com/news/6899457",
+    "expires": "2026-12-12T23:59:00+08:00",
+    "added": "2026-12-10T08:21:07+08:00"
   },
   {
     "id": "firefox-vpn-unlimited",
