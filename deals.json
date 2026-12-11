@@ -135,6 +135,24 @@
     "added": "2026-12-10T08:21:07+08:00"
   },
   {
+    "id": "meta-muse-invite-1b-tokens",
+    "category": "AI 免費額度",
+    "title": "Meta Muse 台灣上線：註冊 48 小時內兌換邀請碼送 10 億 Token",
+    "note": "Meta 的 AI 代理 Muse 12/10 開放台灣，新用戶加入後 48 小時內到「設定＞一般＞兌換邀請代碼」輸入別人的邀請碼，雙方各得 10 億 Muse Token 使用額度（只是 AI 用量單位，不是加密貨幣、不能換現）。邀請碼可在共享區找。",
+    "href": "https://mrmad.com.tw/meta-muse-ai-invite-code",
+    "expires": null,
+    "added": "2026-12-11T08:20:38+08:00"
+  },
+  {
+    "id": "midjourney-v9-25-free-images",
+    "category": "AI 免費額度",
+    "title": "Midjourney V9：曾經訂閱過的舊用戶免費送 25 張",
+    "note": "Midjourney 官方宣布：以前訂過、現在沒有付費方案的帳號，直接登入就能拿 25 張免費圖試 V9 新模型。",
+    "href": "https://x.com/midjourney/status/2130785527070949681",
+    "expires": null,
+    "added": "2026-12-11T08:20:38+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -250,15 +268,6 @@
     "href": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
     "expires": "2026-12-15T23:59:00+08:00",
     "added": "2026-11-29T08:20:13+08:00"
-  },
-  {
-    "id": "napoli-pizza-wings-199",
-    "category": "吃喝",
-    "title": "拿坡里 外帶小披薩＋4 隻炸雞翅 $199",
-    "note": "拿坡里「翅在必得」，11/30–12/10 外帶小披薩＋4 隻炸雞翅（原味／辣味）只要 199 元。",
-    "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1795965286.A.872.html",
-    "expires": "2026-12-10T23:59:00+08:00",
-    "added": "2026-11-30T08:14:28+08:00"
   },
   {
     "id": "ipass-sushiexpress-299-50-dec",
@@ -378,15 +387,6 @@
     "added": "2026-11-29T08:20:13+08:00"
   },
   {
-    "id": "epic-strange-antiquities",
-    "category": "軟體訂閱",
-    "title": "Epic 免費領《Strange Antiquities》",
-    "note": "Epic Games Store 限免，領取後永久保留，至台灣時間 12/11 00:00。",
-    "href": "https://store.epicgames.com/",
-    "expires": "2026-12-11T00:00:00+08:00",
-    "added": "2026-12-04T08:23:03+08:00"
-  },
-  {
     "id": "elevenlabs-starter-1usd-1215",
     "category": "軟體訂閱",
     "title": "ElevenLabs Starter 方案首月 US$1",
@@ -394,6 +394,24 @@
     "href": "https://elevenlabs.io/pricing",
     "expires": "2026-12-15T23:59:00+08:00",
     "added": "2026-12-06T08:21:23+08:00"
+  },
+  {
+    "id": "epic-skull-and-bones-1218",
+    "category": "軟體訂閱",
+    "title": "Epic 聖誕限免第 1 款：《碧海黑帆 Skull and Bones》豪華版",
+    "note": "Epic 假期特賣送的第一款神秘遊戲，台灣區免費頁可領（0 元），12/18 00:00 前按「取得」就永久入庫；帳號需先開雙重認證。下一款神秘遊戲 12/18 揭曉。",
+    "href": "https://store.epicgames.com/zh-Hant/p/skull-and-bones--deluxe-edition",
+    "expires": "2026-12-18T00:00:00+08:00",
+    "added": "2026-12-11T08:20:37+08:00"
+  },
+  {
+    "id": "steam-free-weekend-palworld-1214",
+    "category": "軟體訂閱",
+    "title": "Steam 免費週末：Palworld 幻獸帕魯等 6 款限時免費玩",
+    "note": "Palworld、Wizard with a Gun、Abyssus、Real VR Fishing、Descenders Next 免費玩到 12/14，ARK: Survival Ascended 到 12/17；是限時試玩不是永久送，喜歡的話活動期間買有折扣。",
+    "href": "https://gamerant.com/steam-free-weekend-6-december-14-2026/",
+    "expires": "2026-12-14T23:59:00+08:00",
+    "added": "2026-12-11T08:20:37+08:00"
   },
   {
     "id": "esun-icashpay-plus-6pct-dec",
@@ -510,5 +528,14 @@
     "href": "https://news.tvbs.com.tw/life/4061283",
     "expires": null,
     "added": "2026-12-09T08:21:08+08:00"
+  },
+  {
+    "id": "seven-clam-chicken-soup-rice-99",
+    "category": "網友推薦",
+    "title": "7-11 極饗－蛤蠣燉雞濃湯飯 99 元",
+    "note": "Threads 網友分享的冷藏新品，貼文破百萬瀏覽、近 2 萬讚，留言很多人說好吃、天冷暖胃、連吃五天；也有人提醒偏鹹。不到百元、肉量算多。",
+    "href": "https://www.ctee.com.tw/news/20261208700965-431401",
+    "expires": null,
+    "added": "2026-12-11T08:20:38+08:00"
   }
 ]
