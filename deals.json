@@ -153,6 +153,15 @@
     "added": "2026-12-11T08:20:38+08:00"
   },
   {
+    "id": "inception-mercury-100m-tokens",
+    "category": "AI 免費額度",
+    "title": "Inception Mercury API：新帳號送 1 億免費 Token",
+    "note": "擴散式 LLM Mercury（OpenAI 相容 API），每個新 API key 一次性送 1 億 token，不用綁卡，速率上限也提高 10 倍。",
+    "href": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
+    "expires": null,
+    "added": "2026-12-14T08:21:48+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -187,6 +196,15 @@
     "href": "https://www.nownews.com/news/6899457",
     "expires": "2026-12-17T23:59:00+08:00",
     "added": "2026-12-10T08:21:07+08:00"
+  },
+  {
+    "id": "momo-double12-encore-500-122-1214",
+    "category": "電商檔期",
+    "title": "momo 雙12 返場：全站滿 500 折 122（只到今天 12/14）",
+    "note": "雙12 正日過後 momo 主會場還有 12/13–12/14 限定全站折價券，滿 $500 折 $122，門檻低，要補日用品可趁今天。請在主會場先領券。來源：[小資省錢研究所](https://savinglabtw.com/double-12/)。",
+    "href": "https://www.momoshop.com.tw/",
+    "expires": "2026-12-14T23:59:00+08:00",
+    "added": "2026-12-14T08:21:48+08:00"
   },
   {
     "id": "carrefour-yearend-200-90",
@@ -243,15 +261,6 @@
     "added": "2026-12-08T08:14:34+08:00"
   },
   {
-    "id": "costco-online-pg-buy3-80-1213",
-    "category": "居家生活",
-    "title": "好市多線上 指定 P&G 清潔用品買 2 件 85 折、買 3 件 8 折",
-    "note": "汰漬洗衣膠囊、Bounty 廚房紙巾、Cascade 洗碗錠等指定品項（含運），不限次數但單筆只能套一種折扣；需好市多會員。",
-    "href": "https://www.costco.com.tw/",
-    "expires": "2026-12-13T23:59:00+08:00",
-    "added": "2026-12-09T08:21:08+08:00"
-  },
-  {
     "id": "pxmart-store-double12-fresh-1214",
     "category": "居家生活",
     "title": "全聯／大全聯門市雙12生鮮爆殺：智利櫻桃每公斤 579 元、鮭魚菲力 199 元",
@@ -261,13 +270,13 @@
     "added": "2026-12-12T08:22:15+08:00"
   },
   {
-    "id": "pxmart-line-bogo-1213",
+    "id": "taiwater-ebill-7eleven-50-2026",
     "category": "居家生活",
-    "title": "全聯 LINE 好友限定買一送一（只到今天 12/13）",
-    "note": "門市 12/12–12/13 限定：韓國不倒翁 Q 拉麵（平均每包約 14 元）、恰恰瓜子五香／焦糖／茶衣（平均每包約 30 元）、維義特級初榨橄欖油（平均一瓶 170 元）、台塑生醫沐浴露 買一送一。",
-    "href": "https://www.nownews.com/news/6900268",
-    "expires": "2026-12-13T23:59:00+08:00",
-    "added": "2026-12-13T08:18:00+08:00"
+    "title": "台水首次申辦 E 帳單送 7-11 50 元禮券＋折水費",
+    "note": "台水用戶 2026 年內首次申辦水費 E 帳單（Email 或簡訊二擇一）可得統一超商 50 元商品卡，E 帳單本身也有水費折扣。各區處表單不同，新竹屬台水第三區，先看新竹縣政府公告的申請方式。",
+    "href": "https://www.hsinchu.gov.tw/News_Content.aspx?n=153&s=258697",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-14T08:21:48+08:00"
   },
   {
     "id": "mcd-app-drink-bogo-dec",
@@ -396,6 +405,24 @@
     "added": "2026-12-13T08:18:00+08:00"
   },
   {
+    "id": "napoli-monthly-199-1220",
+    "category": "吃喝",
+    "title": "拿坡里月月慶：大披薩 199 元、6 塊炸雞 209 元",
+    "note": "12/11–12/20 拿坡里月月慶，大披薩 $199、6 塊雞 $209（PTT 省錢板情報）。",
+    "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1797146417.A.2A3.html",
+    "expires": "2026-12-20T23:59:00+08:00",
+    "added": "2026-12-14T08:21:48+08:00"
+  },
+  {
+    "id": "dominos-thanks-week-199-1220",
+    "category": "吃喝",
+    "title": "達美樂顧客感謝週：外帶大披薩 199 元起",
+    "note": "12/12–12/20 外帶大披薩 1 個 $199 起，加 $60 可升級樂無邊鬆厚餅皮。限外帶。",
+    "href": "https://www.findcoupon.tw/showroom-1008%2Fnews",
+    "expires": "2026-12-20T23:59:00+08:00",
+    "added": "2026-12-14T08:21:48+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -439,6 +466,15 @@
     "href": "https://gamerant.com/steam-free-weekend-6-december-14-2026/",
     "expires": "2026-12-14T23:59:00+08:00",
     "added": "2026-12-11T08:20:37+08:00"
+  },
+  {
+    "id": "zapier-mcp-free-calls-0105",
+    "category": "軟體訂閱",
+    "title": "Zapier MCP 工具呼叫免費（不扣 task）到 1/5",
+    "note": "Claude、ChatGPT、Cursor 等 AI 透過 Zapier MCP 呼叫成功不扣 task，免費、試用與付費帳號都適用，到美東 2027/1/5 中午（台灣 1/6 凌晨 1 點）。",
+    "href": "https://zapier.com/mcp",
+    "expires": "2027-01-06T01:00:00+08:00",
+    "added": "2026-12-14T08:21:48+08:00"
   },
   {
     "id": "airlines-yearend-ci-jx-1218",
