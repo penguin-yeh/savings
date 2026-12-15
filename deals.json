@@ -36,15 +36,6 @@
     "added": "2026-11-29T08:20:13+08:00"
   },
   {
-    "id": "workbuddy-deepseek-v41-flash-free",
-    "category": "AI 免費額度",
-    "title": "WorkBuddy 國際版 DeepSeek V4.1 Flash 免費用兩週",
-    "note": "騰訊 WorkBuddy 國際版 12/1–12/14 選用 DeepSeek V4.1 Flash 模型時，聊天、寫作、寫程式都不扣 credits；登入 [workbuddy.ai](https://www.workbuddy.ai) 即可使用，不需綁卡。",
-    "href": "https://inews.hket.com/article/4234122/",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-02T08:19:08+08:00"
-  },
-  {
     "id": "encore-google-ai-pro-10",
     "category": "AI 免費額度",
     "title": "Encore 抽 10 份 Google AI Pro 訂閱",
@@ -97,15 +88,6 @@
     "href": "https://grok.com/builders",
     "expires": null,
     "added": "2026-12-06T08:21:23+08:00"
-  },
-  {
-    "id": "archil-holiday-hackathon-100",
-    "category": "AI 免費額度",
-    "title": "Archil Holiday Hackathon：報名送 US$100 額度",
-    "note": "用 GitHub 或 Google 登入報名即送 US$100 Archil 額度（效期一個月），免費參加，12/14 截止提交，可抽 Mac mini 等獎品。",
-    "href": "https://archil.com/holiday-hackathon",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-07T08:17:11+08:00"
   },
   {
     "id": "nebius-builder-program-credits",
@@ -162,6 +144,33 @@
     "added": "2026-12-14T08:21:48+08:00"
   },
   {
+    "id": "tabstack-mozilla-10000-credits",
+    "category": "AI 免費額度",
+    "title": "Mozilla Tabstack 新帳號送 10,000 免費額度（免綁卡）",
+    "note": "Mozilla 推出給 AI Agent 用的網頁 API（抽網頁成 Markdown／JSON、自動研究）。註冊即送一次性 10,000 credits，不用信用卡；抽一頁 Markdown 約 10 credits，約可抽 1,000 頁。用完才需付費（US$10／月起）。",
+    "href": "https://tabstack.ai/pricing",
+    "expires": null,
+    "added": "2026-12-15T08:16:30+08:00"
+  },
+  {
+    "id": "daytona-200-free-compute",
+    "category": "AI 免費額度",
+    "title": "Daytona 新帳號送 US$200 沙箱算力（免綁卡）",
+    "note": "給 AI Agent 跑程式碼的隔離沙箱服務，新帳號一次性送 US$200 算力、不用綁卡，按秒計費；免費額度不能用在 GPU 沙箱。",
+    "href": "https://www.daytona.io/pricing",
+    "expires": null,
+    "added": "2026-12-15T08:16:30+08:00"
+  },
+  {
+    "id": "vercel-fish-audio-free-1231",
+    "category": "AI 免費額度",
+    "title": "Vercel AI Gateway：Fish Audio S3 Pro 語音合成＋Transcribe 2 Pro 轉文字免費到 12/31",
+    "note": "Vercel 官方公告，Fish Audio 的 TTS 模型 S3 Pro 與支援講者辨識的語音轉文字 Transcribe 2 Pro 在 AI Gateway 上免費用到 12/31，有 Vercel 帳號即可呼叫。",
+    "href": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-15T08:16:30+08:00"
+  },
+  {
     "id": "shopee-dec-800-100",
     "category": "電商檔期",
     "title": "蝦皮 12 月四波全站滿 800 折 100",
@@ -180,15 +189,6 @@
     "added": "2026-12-02T08:19:08+08:00"
   },
   {
-    "id": "shopee-1212-12pct-coupon",
-    "category": "電商檔期",
-    "title": "蝦皮雙12 全站 12 折券：滿 1,000 最高折 880",
-    "note": "滿 1,000 元最高折 880 元。開放使用時段：12/7–12/10 每晚 20:00、12/11 20:00–23:00 整點、12/12 00:00 及 15:00–23:00 整點，12/13–14 另有限量時段。生日賓果至 12/9，連 3 線可得 12/12 限用全站 999 元券（限量）。",
-    "href": "https://www.storm.mg/article/11188237",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-07T08:17:11+08:00"
-  },
-  {
     "id": "pxmart-ec-double12-1217",
     "category": "電商檔期",
     "title": "全聯全電商雙12：滿 1,500 折 100、每晚 8–10 點滿千 88 折",
@@ -196,15 +196,6 @@
     "href": "https://www.nownews.com/news/6899457",
     "expires": "2026-12-17T23:59:00+08:00",
     "added": "2026-12-10T08:21:07+08:00"
-  },
-  {
-    "id": "momo-double12-encore-500-122-1214",
-    "category": "電商檔期",
-    "title": "momo 雙12 返場：全站滿 500 折 122（只到今天 12/14）",
-    "note": "雙12 正日過後 momo 主會場還有 12/13–12/14 限定全站折價券，滿 $500 折 $122，門檻低，要補日用品可趁今天。請在主會場先領券。來源：[小資省錢研究所](https://savinglabtw.com/double-12/)。",
-    "href": "https://www.momoshop.com.tw/",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-14T08:21:48+08:00"
   },
   {
     "id": "carrefour-yearend-200-90",
@@ -261,15 +252,6 @@
     "added": "2026-12-08T08:14:34+08:00"
   },
   {
-    "id": "pxmart-store-double12-fresh-1214",
-    "category": "居家生活",
-    "title": "全聯／大全聯門市雙12生鮮爆殺：智利櫻桃每公斤 579 元、鮭魚菲力 199 元",
-    "note": "全聯實體門市至 12/14，智利空運櫻桃每公斤 579 元（現省 371 元）、挪威鮭魚菲力 199 元、日本生干貝 299 元、青花菜 39 元；美味堂東北酸菜白肉鍋、藥膳羊肉爐、薑母鴨、麻油雞皆 159 元。大全聯青花菜 38 元、牛番茄 65 元。",
-    "href": "https://udn.com/news/story/124378/9935105",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-12T08:22:15+08:00"
-  },
-  {
     "id": "taiwater-ebill-7eleven-50-2026",
     "category": "居家生活",
     "title": "台水首次申辦 E 帳單送 7-11 50 元禮券＋折水費",
@@ -322,15 +304,6 @@
     "href": "https://www.3375.com.tw/Info/NewsDetail/dd12c48161b448b3a8475af0a43de99e",
     "expires": "2026-12-16T23:59:00+08:00",
     "added": "2026-12-03T08:21:07+08:00"
-  },
-  {
-    "id": "kfc-double12-1214",
-    "category": "吃喝",
-    "title": "肯德基嗑翻雙12：買大堡送小堡 95 元、6 塊炸雞桶 299 元",
-    "note": "12/1–12/14，咔啦雞腿堡＋原味脆雞堡95元、6塊炸雞可樂桶299元；小薯、薯餅、QQ球、中杯可樂買一送一；外送滿800輸入800FREE送蛋撻禮盒。",
-    "href": "https://ec.ltn.com.tw/article/breakingnews/5658629",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-04T08:23:03+08:00"
   },
   {
     "id": "mos-big-milk-tea-buy12get12",
@@ -387,15 +360,6 @@
     "added": "2026-12-12T08:22:15+08:00"
   },
   {
-    "id": "pizzahut-double12-bogo-1214",
-    "category": "吃喝",
-    "title": "必勝客雙12：玉米濃湯、烤雞、QQ球買一送一，大披薩 199 元",
-    "note": "至 12/14：黃金玉米濃湯買一送一 98 元、青花椒烤雞 1 翅 1 腿買一送一 138 元、抹茶可可 QQ 球買一送一 138 元；PK 雙饗卡 APP 單點指定大披薩 199 元、一公尺派對盒 1,212 元起。",
-    "href": "https://www.nownews.com/news/6898990",
-    "expires": "2026-12-14T23:59:00+08:00",
-    "added": "2026-12-13T08:18:00+08:00"
-  },
-  {
     "id": "burgerking-yearend-bogo-0101",
     "category": "吃喝",
     "title": "漢堡王年終吃堡狂歡券：雞塊、薯條、洋蔥圈買一送一",
@@ -421,6 +385,42 @@
     "href": "https://www.findcoupon.tw/showroom-1008%2Fnews",
     "expires": "2026-12-20T23:59:00+08:00",
     "added": "2026-12-14T08:21:48+08:00"
+  },
+  {
+    "id": "mcd-app-fries-hashbrown-cone-bogo-1220",
+    "category": "吃喝",
+    "title": "麥當勞 APP 中薯、薯餅、蛋捲冰淇淋買一送一",
+    "note": "麥當勞 APP 全球版領券，單點中薯（10:30 後）、薯餅（早餐時段）、蛋捲冰淇淋買一送一，另有超值全餐送蘋果派／玉米湯／麥脆鷄腿券，用到 12/20。",
+    "href": "https://nnyy.tw/christmas-deals/",
+    "expires": "2026-12-20T23:59:00+08:00",
+    "added": "2026-12-15T08:16:31+08:00"
+  },
+  {
+    "id": "kfc-xmas-bucket-399-eggtart-0104",
+    "category": "吃喝",
+    "title": "肯德基聖誕分享桶 399 元送 6 顆蛋撻＋紙包雞套餐買一送一",
+    "note": "12/15 起 3 款炸雞分享桶任選 399 元，每桶加送 6 顆原味蛋撻（到 1/4）；12/15–12/17 香草紙包雞套餐買一送一；12/16 10:30 PK 雙饗卡 APP 限量搶咔啦雞腿堡 2 個 95 元。",
+    "href": "https://nnyy.tw/christmas-deals/",
+    "expires": "2027-01-04T23:59:00+08:00",
+    "added": "2026-12-15T08:16:31+08:00"
+  },
+  {
+    "id": "pizzahut-xmas-wreath-429-1228",
+    "category": "吃喝",
+    "title": "必勝客聖誕花圈芝心比薩 5 折 429 元",
+    "note": "聖誕限定花圈嫩雞芝心比薩單點 5 折 429 元，門市、官網、APP 都能點，限量售完為止，到 12/28。",
+    "href": "https://nnyy.tw/christmas-deals/",
+    "expires": "2026-12-28T23:59:00+08:00",
+    "added": "2026-12-15T08:16:31+08:00"
+  },
+  {
+    "id": "dominos-buy-large-get-large-0110",
+    "category": "吃喝",
+    "title": "達美樂買大送大再送大可樂",
+    "note": "外送、外帶買 1 個大披薩送 1 個大披薩，再送 1 瓶大可樂，到 2027/1/10；聚餐跨年很划算。",
+    "href": "https://nnyy.tw/christmas-deals/",
+    "expires": "2027-01-10T23:59:00+08:00",
+    "added": "2026-12-15T08:16:31+08:00"
   },
   {
     "id": "firefox-vpn-unlimited",
@@ -456,15 +456,6 @@
     "note": "Epic 假期特賣送的第一款神秘遊戲，台灣區免費頁可領（0 元），12/18 00:00 前按「取得」就永久入庫；帳號需先開雙重認證。下一款神秘遊戲 12/18 揭曉。",
     "href": "https://store.epicgames.com/zh-Hant/p/skull-and-bones--deluxe-edition",
     "expires": "2026-12-18T00:00:00+08:00",
-    "added": "2026-12-11T08:20:37+08:00"
-  },
-  {
-    "id": "steam-free-weekend-palworld-1214",
-    "category": "軟體訂閱",
-    "title": "Steam 免費週末：Palworld 幻獸帕魯等 6 款限時免費玩",
-    "note": "Palworld、Wizard with a Gun、Abyssus、Real VR Fishing、Descenders Next 免費玩到 12/14，ARK: Survival Ascended 到 12/17；是限時試玩不是永久送，喜歡的話活動期間買有折扣。",
-    "href": "https://gamerant.com/steam-free-weekend-6-december-14-2026/",
-    "expires": "2026-12-14T23:59:00+08:00",
     "added": "2026-12-11T08:20:37+08:00"
   },
   {
