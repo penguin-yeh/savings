@@ -414,6 +414,33 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
+    "id": "seven-share-day-12get6-1220",
+    "category": "吃喝",
+    "title": "7-11 愛分享日：特大濃萃美式／拿鐵、特大厚乳拿鐵買 12 送 6",
+    "note": "到 12/20，用 OPENPOINT「行動隨時取」寄杯。",
+    "href": "https://news.tvbs.com.tw/life/4065418",
+    "expires": "2026-12-20T23:59:00+08:00",
+    "added": "2026-12-16T20:56:17+08:00"
+  },
+  {
+    "id": "okmart-coffee-teaegg-45-1222",
+    "category": "吃喝",
+    "title": "OK mart 大杯莊園美式＋2 顆茶葉蛋 45 元",
+    "note": "到 12/22。大杯莊園拿鐵＋2 顆茶葉蛋 55 元。",
+    "href": "https://news.tvbs.com.tw/life/4065418",
+    "expires": "2026-12-22T23:59:00+08:00",
+    "added": "2026-12-16T20:56:17+08:00"
+  },
+  {
+    "id": "familymart-teaegg-coffee-39-0216",
+    "category": "吃喝",
+    "title": "全家 2 顆茶葉蛋＋小杯經典美式 39 元",
+    "note": "到 2/16，限熱飲。換小杯經典拿鐵是 49 元。",
+    "href": "https://news.tvbs.com.tw/life/4065418",
+    "expires": "2027-02-16T23:59:00+08:00",
+    "added": "2026-12-16T20:56:17+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -493,6 +520,15 @@
     "href": "https://www.nownews.com/news/6898706",
     "expires": "2026-12-31T23:59:00+08:00",
     "added": "2026-12-07T08:17:11+08:00"
+  },
+  {
+    "id": "esun-shopee-mall-999-100-dec",
+    "category": "刷卡回饋",
+    "title": "玉山卡蝦皮直營單筆滿 999 折 100",
+    "note": "12/1–12/31，免登錄、免領券，全額刷玉山卡。每月限 10,000 次、每戶 1 次，每天依結帳時間先搶先贏。",
+    "href": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=2100_12",
+    "expires": "2026-12-31T23:59:00+08:00",
+    "added": "2026-12-16T20:56:17+08:00"
   },
   {
     "id": "dcard-tiger-neck",
