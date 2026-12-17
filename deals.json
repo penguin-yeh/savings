@@ -279,15 +279,6 @@
     "added": "2026-12-03T08:21:07+08:00"
   },
   {
-    "id": "sanshang-anniversary-1208-1216",
-    "category": "吃喝",
-    "title": "三商巧福週年慶 原汁牛肉麵／紅燒排骨飯 119 元",
-    "note": "12/8–12/16，加中杯飲料 145 元；12/8–12/10 姓名有「福」字出示證件送滷香排骨，外送與部分交流道門市不適用",
-    "href": "https://www.3375.com.tw/Info/NewsDetail/dd12c48161b448b3a8475af0a43de99e",
-    "expires": "2026-12-16T23:59:00+08:00",
-    "added": "2026-12-03T08:21:07+08:00"
-  },
-  {
     "id": "mos-big-milk-tea-buy12get12",
     "category": "吃喝",
     "title": "摩斯大冰奶 買 12 送 12（一杯約 30 元）",
@@ -439,6 +430,24 @@
     "href": "https://news.tvbs.com.tw/life/4065418",
     "expires": "2027-02-16T23:59:00+08:00",
     "added": "2026-12-16T20:56:17+08:00"
+  },
+  {
+    "id": "starbucks-2nd-half-1217",
+    "category": "吃喝",
+    "title": "星巴克指定飲品第 2 杯半價（今天最後一天）",
+    "note": "12/15–12/17。買兩杯同口味、同冰熱的大杯以上指定飲品，例如焦糖瑪奇朵、福吉茶那堤、冷萃咖啡，第 2 杯半價；單筆最多 4 杯。外送、行動預點、車道不適用。",
+    "href": "https://www.nownews.com/news/6900582",
+    "expires": "2026-12-17T23:59:00+08:00",
+    "added": "2026-12-17T08:08:34+08:00"
+  },
+  {
+    "id": "hilife-cappuccino-bogo-0105",
+    "category": "吃喝",
+    "title": "萊爾富 Hi Café 大杯卡布奇諾買一送一",
+    "note": "12/9–1/5，一杯原價 55 元，兩杯 55 元。",
+    "href": "https://info.talk.tw/drink-deals/",
+    "expires": "2027-01-05T23:59:00+08:00",
+    "added": "2026-12-17T08:08:34+08:00"
   },
   {
     "id": "firefox-vpn-unlimited",
