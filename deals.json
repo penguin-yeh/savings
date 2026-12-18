@@ -180,15 +180,6 @@
     "added": "2026-11-28T08:22:36+08:00"
   },
   {
-    "id": "pxmart-ec-double12-1217",
-    "category": "電商檔期",
-    "title": "全聯全電商雙12：滿 1,500 折 100、每晚 8–10 點滿千 88 折",
-    "note": "12/10–12/17 全聯全電商單筆滿 1,500 現折 100；每天 20:00–21:59 單筆滿 1,000 享 88 折（最高折 388）。12/12 當天 08:00 起每 2 小時發 88 折券（無門檻、最高折 500、限當天用）；12/11 23:00–12/12 23:59 滿 1,212 再折 122。全支付滿 2,000 登記送 1,200 福利點（每日限量）。箱購衛生紙每滿 699 送 1,000 福利點。",
-    "href": "https://www.nownews.com/news/6899457",
-    "expires": "2026-12-17T23:59:00+08:00",
-    "added": "2026-12-10T08:21:07+08:00"
-  },
-  {
     "id": "carrefour-yearend-200-90",
     "category": "居家生活",
     "title": "家樂福年末感謝祭 熱銷 200 品 9 折＋廢棄下樓費 0 元",
@@ -214,24 +205,6 @@
     "href": "https://www.costco.com.tw/medias/sys_master/pdf/hd6/he1/521036372246558.pdf",
     "expires": "2026-12-20T23:59:00+08:00",
     "added": "2026-12-04T08:23:03+08:00"
-  },
-  {
-    "id": "pxmart-lifewill-bogo-1217",
-    "category": "居家生活",
-    "title": "全聯生活誌買一送一：衛生紙、廚房紙巾、拌麵等",
-    "note": "春風抽取衛生紙 2 串 176 元、維達廚房紙巾 2 串 158 元、可麗舒 2 串 289 元、Tempo 紙手帕任 2 組 134 元，另有多款拌麵泡麵",
-    "href": "https://www.pxmart.com.tw/campaign/life-will/best-buy/%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%E5%A4%A7%E9%9B%86%E5%90%88",
-    "expires": "2026-12-17T23:59:00+08:00",
-    "added": "2026-12-05T08:22:03+08:00"
-  },
-  {
-    "id": "pxmart-tissue-699-100-1217",
-    "category": "居家生活",
-    "title": "全聯生活誌：衛生紙／面紙滿 699 折 100",
-    "note": "12/4–12/17，衛生紙／面紙／廚房紙巾／濕巾滿 699 折 100；三／四層抽取式衛生紙任 3 串送 500 福利點；全店泡麵單筆滿 299 折 30。",
-    "href": "https://www.pxmart.com.tw/campaign/life-will/edm",
-    "expires": "2026-12-17T23:59:00+08:00",
-    "added": "2026-12-07T08:17:11+08:00"
   },
   {
     "id": "ikea-family-85off-1230",
@@ -417,7 +390,7 @@
     "id": "okmart-coffee-teaegg-45-1222",
     "category": "吃喝",
     "title": "OK mart 大杯莊園美式＋2 顆茶葉蛋 45 元",
-    "note": "到 12/22。大杯莊園拿鐵＋2 顆茶葉蛋 55 元。",
+    "note": "到 12/22。大杯莊園拿鐵＋2 顆茶葉蛋 55 元。另一則新聞寫美式 49 元、拿鐵 59 元，以門市標價為準。",
     "href": "https://news.tvbs.com.tw/life/4065418",
     "expires": "2026-12-22T23:59:00+08:00",
     "added": "2026-12-16T20:56:17+08:00"
@@ -432,15 +405,6 @@
     "added": "2026-12-16T20:56:17+08:00"
   },
   {
-    "id": "starbucks-2nd-half-1217",
-    "category": "吃喝",
-    "title": "星巴克指定飲品第 2 杯半價（今天最後一天）",
-    "note": "12/15–12/17。買兩杯同口味、同冰熱的大杯以上指定飲品，例如焦糖瑪奇朵、福吉茶那堤、冷萃咖啡，第 2 杯半價；單筆最多 4 杯。外送、行動預點、車道不適用。",
-    "href": "https://www.nownews.com/news/6900582",
-    "expires": "2026-12-17T23:59:00+08:00",
-    "added": "2026-12-17T08:08:34+08:00"
-  },
-  {
     "id": "hilife-cappuccino-bogo-0105",
     "category": "吃喝",
     "title": "萊爾富 Hi Café 大杯卡布奇諾買一送一",
@@ -450,6 +414,24 @@
     "added": "2026-12-17T08:08:34+08:00"
   },
   {
+    "id": "familymart-letscafe-2nd-10-1222",
+    "category": "吃喝",
+    "title": "全家 Let's Café 大特濃美式／拿鐵／厚奶拿鐵第 2 杯 10 元",
+    "note": "12/18–12/22，同品項。同檔期還有安城湯麵、杜老爺甜筒買 1 送 1，浪味仙田園蔬菜、可口可樂 435ml 買 2 送 2。",
+    "href": "https://www.chinatimes.com/realtimenews/20261217002015-260405",
+    "expires": "2026-12-22T23:59:00+08:00",
+    "added": "2026-12-18T08:07:32+08:00"
+  },
+  {
+    "id": "burgerking-whopper-meal-179-1220",
+    "category": "吃喝",
+    "title": "漢堡王華堡套餐 179 元（原價 231）",
+    "note": "12/18–12/20。機場店、科技廠店、兒童樂園店不適用；再加 1 元可加購 8 入雞薯條。",
+    "href": "https://applealmond.com/posts/335904",
+    "expires": "2026-12-20T23:59:00+08:00",
+    "added": "2026-12-18T08:07:32+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -457,15 +439,6 @@
     "href": "https://blog.mozilla.org/en/firefox/built-in-vpn-unlimited-data/",
     "expires": "2027-01-31",
     "added": "2026-11-25T08:20:54+08:00"
-  },
-  {
-    "id": "epic-skull-and-bones-1218",
-    "category": "軟體訂閱",
-    "title": "Epic 聖誕限免第 1 款：《碧海黑帆 Skull and Bones》豪華版",
-    "note": "Epic 假期特賣送的第一款神秘遊戲，台灣區免費頁可領（0 元），12/18 00:00 前按「取得」就永久入庫；帳號需先開雙重認證。下一款神秘遊戲 12/18 揭曉。",
-    "href": "https://store.epicgames.com/zh-Hant/p/skull-and-bones--deluxe-edition",
-    "expires": "2026-12-18T00:00:00+08:00",
-    "added": "2026-12-11T08:20:37+08:00"
   },
   {
     "id": "zapier-mcp-free-calls-0105",
@@ -484,6 +457,15 @@
     "href": "https://www.4gamers.com.tw/news/detail/80729/steam-sale-festival-schedule-2026-2027",
     "expires": "2027-01-05T02:00:00+08:00",
     "added": "2026-12-16T01:11:26+08:00"
+  },
+  {
+    "id": "epic-my-time-at-sandrock-1218",
+    "category": "軟體訂閱",
+    "title": "Epic 聖誕限免第 2 款：《沙石鎮時光 My Time at Sandrock》",
+    "note": "免費領取到 12/18（台灣時間約 12/19 凌晨 0 點換下一款），領了就永久在帳號裡。",
+    "href": "https://www.notebookcheck.net/Epic-Games-Store-reveals-second-mystery-free-game-of-the-holiday-season-and-it-s-a-post-apocalyptic-life-sim-RPG.1481905.0.html",
+    "expires": "2026-12-19T00:00:00+08:00",
+    "added": "2026-12-18T08:07:32+08:00"
   },
   {
     "id": "airlines-yearend-ci-jx-1218",
