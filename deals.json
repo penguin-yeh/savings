@@ -450,6 +450,24 @@
     "added": "2026-12-21T08:07:28+08:00"
   },
   {
+    "id": "mcd-xmas-bogo-1227",
+    "category": "吃喝",
+    "title": "麥當勞聖誕優惠券：大薯、6 塊麥克鷄塊、OREO 冰炫風、薯餅買一送一",
+    "note": "到 12/27。平日和週末券分開，同一項可以各用一次。手機點餐滿 250 送中薯、滿 399 送麥脆鷄腿。",
+    "href": "https://tw.news.yahoo.com/%E9%BA%A5%E7%95%B6%E5%8B%9E%E8%81%96%E8%AA%95%E5%A4%A7%E6%94%BE%E9%80%81-%E5%A4%A7%E8%96%AF-%E9%9B%9E%E5%A1%8A%E8%B2%B71%E9%80%811-6%E5%A4%A7%E9%80%9F%E9%A3%9F%E5%84%AA%E6%83%A0-%E6%AC%A1%E7%9C%8B-030100489.html",
+    "expires": "2026-12-27T23:59:00+08:00",
+    "added": "2026-12-22T08:08:01+08:00"
+  },
+  {
+    "id": "burgerking-chicken-10pc-159-0125",
+    "category": "吃喝",
+    "title": "漢堡王雞食行樂：10 塊雞塊套餐 159 元",
+    "note": "含中薯和中杯飲料，到 1/25。6 塊套餐 136 元。",
+    "href": "https://tw.news.yahoo.com/%E9%BA%A5%E7%95%B6%E5%8B%9E%E8%81%96%E8%AA%95%E5%A4%A7%E6%94%BE%E9%80%81-%E5%A4%A7%E8%96%AF-%E9%9B%9E%E5%A1%8A%E8%B2%B71%E9%80%811-6%E5%A4%A7%E9%80%9F%E9%A3%9F%E5%84%AA%E6%83%A0-%E6%AC%A1%E7%9C%8B-030100489.html",
+    "expires": "2027-01-25T23:59:00+08:00",
+    "added": "2026-12-22T08:08:01+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -477,13 +495,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-graveyard-keeper-1221",
+    "id": "epic-demonic-mahjong-1222",
     "category": "軟體訂閱",
-    "title": "Epic 聖誕限免：《Graveyard Keeper 墓園物語》",
-    "note": "免費領取到台灣時間 12/22 凌晨 0 點，領了就永久在帳號裡。",
-    "href": "https://gg.deals/freebie/epics-fifth-mystery-freebie-puts-a-twist-on-farming-sims",
-    "expires": "2026-12-22T00:00:00+08:00",
-    "added": "2026-12-21T08:07:28+08:00"
+    "title": "Epic 聖誕限免：《Demonic Mahjong》",
+    "note": "麻將版肉鴿遊戲。免費領取到台灣時間 12/23 凌晨 0 點，領了就永久在帳號裡。",
+    "href": "https://gg.deals/freebie/epics-sixth-mystery-freebie-december-21-has-surprisingly-high-reviews-for-a-mahjong-title",
+    "expires": "2026-12-23T00:00:00+08:00",
+    "added": "2026-12-22T08:08:01+08:00"
   },
   {
     "id": "health-coins-300",
