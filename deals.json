@@ -225,6 +225,15 @@
     "added": "2026-12-19T08:07:55+08:00"
   },
   {
+    "id": "familymart-688-gift-1229",
+    "category": "居家生活",
+    "title": "全家單筆滿 688 元送贈品（大杯美式／拿鐵、哈根達斯迷你杯或五月花衛生紙三選一）",
+    "note": "12/25–12/29，不限付款方式，贈品兌換到 1/21。",
+    "href": "https://www.storm.mg/lifestyle/11193681",
+    "expires": "2026-12-29T23:59:00+08:00",
+    "added": "2026-12-24T08:07:24+08:00"
+  },
+  {
     "id": "ipass-sushiexpress-299-50-dec",
     "category": "吃喝",
     "title": "iPASS MONEY 爭鮮滿 299 回饋 50 元",
@@ -333,15 +342,6 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "sanshang-chicken-8pc-179-1223",
-    "category": "吃喝",
-    "title": "三商炸雞 8 塊滋汁腿排塊桶 179 元（原價 360）",
-    "note": "即日起到 12/23。",
-    "href": "https://www.chinatimes.com/realtimenews/20261215001751-260405",
-    "expires": "2026-12-23T23:59:00+08:00",
-    "added": "2026-12-16T01:11:26+08:00"
-  },
-  {
     "id": "hilife-coffee-2nd-5-0105",
     "category": "吃喝",
     "title": "萊爾富大杯濃萃美式／拿鐵第二杯 5 元",
@@ -414,6 +414,15 @@
     "added": "2026-12-22T08:08:01+08:00"
   },
   {
+    "id": "seven-name-free-americano-0105",
+    "category": "吃喝",
+    "title": "7-11 不可思議咖啡館：姓名有「不、可、思、議」任一字，免費中杯冠軍美式",
+    "note": "出示身分證兌換，到 1/5，每店限量 50 杯送完為止。12/25 生日當天大杯冠軍美式、拿鐵買 2 送 2。",
+    "href": "https://www.storm.mg/lifestyle/11193681",
+    "expires": "2027-01-05T23:59:00+08:00",
+    "added": "2026-12-24T08:07:23+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -441,13 +450,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-dungeon-clawler-1223",
+    "id": "epic-fortune-seller-1224",
     "category": "軟體訂閱",
-    "title": "Epic 聖誕限免：《Dungeon Clawler》",
-    "note": "夾娃娃機加地城的肉鴿遊戲。免費領取到台灣時間 12/24 凌晨 0 點左右，領了就永久在帳號裡。",
-    "href": "https://gg.deals/freebie/epics-7th-mystery-freebie-december-22-is-not-a-typo",
-    "expires": "2026-12-24T00:00:00+08:00",
-    "added": "2026-12-23T08:07:53+08:00"
+    "title": "Epic 聖誕限免：《Fortune Seller》",
+    "note": "哥德風肉鴿遊戲。免費領取到台灣時間 12/25 凌晨 0 點，領了就永久在帳號裡。",
+    "href": "https://www.notebookcheck.net/Epic-Games-reveals-gothic-roguelike-as-new-free-mystery-game-for-Christmas-2026.1487305.0.html",
+    "expires": "2026-12-25T00:00:00+08:00",
+    "added": "2026-12-24T08:07:23+08:00"
   },
   {
     "id": "health-coins-300",
@@ -457,15 +466,6 @@
     "href": "https://applealmond.com/posts/334352",
     "expires": null,
     "added": "2026-12-13T08:18:00+08:00"
-  },
-  {
-    "id": "health-coins-xmas-lottery-1223",
-    "category": "保健／海外",
-    "title": "健康幣聖誕抽獎：新註冊 Health GO 抽 200 元超商禮包（今天截止）",
-    "note": "12/23 23:59 前新註冊 Health GO 並綁定健康存摺就有資格，免消費。共 21,000 份（7-11 約 4,600、全家約 16,400），12/24 抽。之前已綁定的舊會員不列入。",
-    "href": "https://www.nownews.com/news/6900409",
-    "expires": "2026-12-23T23:59:59+08:00",
-    "added": "2026-12-23T08:07:53+08:00"
   },
   {
     "id": "esun-icashpay-plus-6pct-dec",
