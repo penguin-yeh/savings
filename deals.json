@@ -423,6 +423,24 @@
     "added": "2026-12-24T08:07:23+08:00"
   },
   {
+    "id": "familymart-xmas-5days-1229",
+    "category": "吃喝",
+    "title": "全家聖誕檔期：Let's Café 大杯美式／拿鐵第 2 杯 10 元、霜淇淋 2 支 55 元",
+    "note": "12/25–12/29。同檔期 Snickers 花生／杏仁巧克力買 1 送 1，三層抽取式衛生紙買 1 送 2。",
+    "href": "https://www.chinatimes.com/realtimenews/20261224002473-260405",
+    "expires": "2026-12-29T23:59:00+08:00",
+    "added": "2026-12-25T08:07:34+08:00"
+  },
+  {
+    "id": "seven-weekend-oatlatte-1227",
+    "category": "吃喝",
+    "title": "7-11 超值五六日：大杯燕麥拿鐵 2 杯 85 元、辛拉麵等買 1 送 1",
+    "note": "12/25–12/27。指定巧克力、泡麵、冰品、零食買 1 送 1 或買 2 送 2（辛拉麵平均一包 33 元）；CITY TEA 珍珠奶茶 2 杯 88 元。",
+    "href": "https://supertaste.tvbs.com.tw/pack/363118",
+    "expires": "2026-12-27T23:59:00+08:00",
+    "added": "2026-12-25T08:07:35+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -450,13 +468,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-fortune-seller-1224",
+    "id": "epic-sea-of-stars-1225",
     "category": "軟體訂閱",
-    "title": "Epic 聖誕限免：《Fortune Seller》",
-    "note": "哥德風肉鴿遊戲。免費領取到台灣時間 12/25 凌晨 0 點，領了就永久在帳號裡。",
-    "href": "https://www.notebookcheck.net/Epic-Games-reveals-gothic-roguelike-as-new-free-mystery-game-for-Christmas-2026.1487305.0.html",
-    "expires": "2026-12-25T00:00:00+08:00",
-    "added": "2026-12-24T08:07:23+08:00"
+    "title": "Epic 聖誕限免：《星之海 Sea of Stars》日落版",
+    "note": "約 30 小時的復古 RPG，評價很高。免費領取到台灣時間 12/26 凌晨 0 點，領了就永久在帳號裡。",
+    "href": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html",
+    "expires": "2026-12-26T00:00:00+08:00",
+    "added": "2026-12-25T08:07:34+08:00"
   },
   {
     "id": "health-coins-300",
