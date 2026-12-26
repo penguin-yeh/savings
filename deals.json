@@ -162,15 +162,6 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "shopee-dec-800-100",
-    "category": "電商檔期",
-    "title": "蝦皮 12 月四波全站滿 800 折 100",
-    "note": "12/1、12/12、12/18、12/25 各檔期每人可領 1 張全站「滿 $800 折 $100」券；國泰世華蝦皮聯名卡當天可再領「滿 $1,000 折 $100」。是否可與其他券／蝦幣疊加依券面為準。",
-    "href": "https://howlife.cna.com.tw/financial/20261113s008.aspx",
-    "expires": "2026-12-25T23:59:00+08:00",
-    "added": "2026-11-28T08:22:36+08:00"
-  },
-  {
     "id": "carrefour-yearend-200-90",
     "category": "居家生活",
     "title": "家樂福年末感謝祭 熱銷 200 品 9 折＋廢棄下樓費 0 元",
@@ -387,15 +378,6 @@
     "added": "2026-12-20T08:07:38+08:00"
   },
   {
-    "id": "85c-xmas-1225",
-    "category": "吃喝",
-    "title": "85度C 聖誕檔期：12/24 大杯咖啡同品項第 2 杯 30 元",
-    "note": "12/24 當天咖啡第 2 杯 30 元（每人限 3 組）、麵包第 2 件半價；12/20–12/25 長條蛋糕任選 2 條 359 元。外送和電話訂購不適用。",
-    "href": "https://www.nownews.com/news/6902299",
-    "expires": "2026-12-25T23:59:00+08:00",
-    "added": "2026-12-21T08:07:28+08:00"
-  },
-  {
     "id": "mcd-xmas-bogo-1227",
     "category": "吃喝",
     "title": "麥當勞聖誕優惠券：大薯、6 塊麥克鷄塊、OREO 冰炫風、薯餅買一送一",
@@ -441,6 +423,24 @@
     "added": "2026-12-25T08:07:35+08:00"
   },
   {
+    "id": "sanshang-bucket-6get6-0114",
+    "category": "吃喝",
+    "title": "三商炸雞 6 塊炸雞桶送 6 塊避風塘炸雞桶 390 元",
+    "note": "到 1/14。另有炸雞桶送雙色起司雞柳條 299 元、6 塊避風塘炸雞 209 元。",
+    "href": "https://travel.udn.com/travel/story/7193/9959147",
+    "expires": "2027-01-14T23:59:00+08:00",
+    "added": "2026-12-26T08:07:56+08:00"
+  },
+  {
+    "id": "kebuke-redbean-oolong-2nd-60-0103",
+    "category": "吃喝",
+    "title": "可不可熟成紅茶：大杯白玉紅豆烏龍歐蕾第 2 杯 6 折",
+    "note": "到 1/3，加 10 元可換燕麥奶。",
+    "href": "https://travel.udn.com/travel/story/7193/9959147",
+    "expires": "2027-01-03T23:59:00+08:00",
+    "added": "2026-12-26T08:07:56+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -468,13 +468,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-sea-of-stars-1225",
+    "id": "epic-deathloop-1226",
     "category": "軟體訂閱",
-    "title": "Epic 聖誕限免：《星之海 Sea of Stars》日落版",
-    "note": "約 30 小時的復古 RPG，評價很高。免費領取到台灣時間 12/26 凌晨 0 點，領了就永久在帳號裡。",
-    "href": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html",
-    "expires": "2026-12-26T00:00:00+08:00",
-    "added": "2026-12-25T08:07:34+08:00"
+    "title": "Epic 聖誕限免：《DEATHLOOP 死亡循環》",
+    "note": "得過獎的 FPS 大作。免費領取到台灣時間 12/27 凌晨 0 點，領了就永久在帳號裡。",
+    "href": "https://gamerant.com/epic-games-store-free-mystery-games-list-deathloop/",
+    "expires": "2026-12-27T00:00:00+08:00",
+    "added": "2026-12-26T08:07:56+08:00"
   },
   {
     "id": "health-coins-300",
