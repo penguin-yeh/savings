@@ -162,15 +162,6 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "carrefour-yearend-200-90",
-    "category": "居家生活",
-    "title": "家樂福年末感謝祭 熱銷 200 品 9 折＋廢棄下樓費 0 元",
-    "note": "年度熱銷 200 項商品 9 折，另有大型商品廢棄下樓費 0 元；實際品項以門市及網路公告為準。",
-    "href": "https://dealradar.tw/deals/U27dd7d8a",
-    "expires": "2026-12-28",
-    "added": "2026-11-30T08:14:28+08:00"
-  },
-  {
     "id": "pxmart-hotpot-fest-1230",
     "category": "居家生活",
     "title": "全聯／大全聯火鍋祭：國產豬肉滿 199 折 10、急凍精肉任 2 件折 20",
@@ -306,15 +297,6 @@
     "added": "2026-12-15T08:16:31+08:00"
   },
   {
-    "id": "pizzahut-xmas-wreath-429-1228",
-    "category": "吃喝",
-    "title": "必勝客聖誕花圈芝心比薩 5 折 429 元",
-    "note": "聖誕限定花圈嫩雞芝心比薩單點 5 折 429 元，門市、官網、APP 都能點，限量售完為止，到 12/28。",
-    "href": "https://nnyy.tw/christmas-deals/",
-    "expires": "2026-12-28T23:59:00+08:00",
-    "added": "2026-12-15T08:16:31+08:00"
-  },
-  {
     "id": "dominos-buy-large-get-large-0110",
     "category": "吃喝",
     "title": "達美樂買大送大再送大可樂",
@@ -414,6 +396,24 @@
     "added": "2026-12-26T08:07:56+08:00"
   },
   {
+    "id": "burgerking-yearend-1plus1-0101",
+    "category": "吃喝",
+    "title": "漢堡王跨年：指定點心飲料買一送一、1+1 自由配 49 元起",
+    "note": "到 1/1。漢堡加薯條 69 元、單人餐 109 元起。雙人套餐 379 元（原價 518）限官網。",
+    "href": "https://supertaste.tvbs.com.tw/pack/363153",
+    "expires": "2027-01-01T23:59:00+08:00",
+    "added": "2026-12-29T08:07:44+08:00"
+  },
+  {
+    "id": "mcd-yearend-coupons-0103",
+    "category": "吃喝",
+    "title": "麥當勞跨年優惠券：歡樂送滿 399 送大薯、套餐送小薯或中杯飲料",
+    "note": "12/28–1/3，APP 優惠券。首次購買中薯買一送一到 1/19。",
+    "href": "https://supertaste.tvbs.com.tw/pack/363153",
+    "expires": "2027-01-03T23:59:00+08:00",
+    "added": "2026-12-29T08:07:44+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -441,13 +441,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-monument-valley-3-1228",
+    "id": "epic-alien-isolation-1229",
     "category": "軟體訂閱",
-    "title": "Epic 聖誕限免：《紀念碑谷 3 Monument Valley 3》",
-    "note": "療癒系解謎遊戲。免費領取到台灣時間 12/29 凌晨 0 點，領了就永久在帳號裡。",
-    "href": "https://www.notebookcheck.net/Cozy-atmospheric-puzzler-stars-as-post-Christmas-Epic-Games-Store-mystery-free-game.1489465.0.html",
-    "expires": "2026-12-29T00:00:00+08:00",
-    "added": "2026-12-28T08:07:48+08:00"
+    "title": "Epic 年末限免：《異形：孤立 Alien: Isolation》",
+    "note": "評價很高的恐怖生存遊戲。免費領取到台灣時間 12/30 凌晨 0 點，領了就永久在帳號裡。",
+    "href": "https://gamerant.com/epic-games-store-free-alien-isolation-dec-28/",
+    "expires": "2026-12-30T00:00:00+08:00",
+    "added": "2026-12-29T08:07:44+08:00"
   },
   {
     "id": "health-coins-300",
