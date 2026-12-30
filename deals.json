@@ -207,15 +207,6 @@
     "added": "2026-12-19T08:07:55+08:00"
   },
   {
-    "id": "familymart-688-gift-1229",
-    "category": "居家生活",
-    "title": "全家聰明消費學：滿 300 送 10,000 Fa 點、滿 688 送贈品",
-    "note": "12/25–12/29。買指定商品單筆滿 300 元、用全盈+PAY、My FamiPay、全家 Richart 聯名卡或指定銀行卡付款，送 10,000 Fa 點（兌換到 1/21）。滿 688 元不限付款方式，哈根達斯迷你杯、五月花衛生紙或大杯美式／拿鐵三選一；滿 1,188 元再選收納包或扭蛋機。送完為止。",
-    "href": "https://www.setn.com/news/1959156",
-    "expires": "2026-12-29T23:59:00+08:00",
-    "added": "2026-12-24T08:07:24+08:00"
-  },
-  {
     "id": "ipass-sushiexpress-299-50-dec",
     "category": "吃喝",
     "title": "iPASS MONEY 爭鮮滿 299 回饋 50 元",
@@ -369,15 +360,6 @@
     "added": "2026-12-24T08:07:23+08:00"
   },
   {
-    "id": "familymart-xmas-5days-1229",
-    "category": "吃喝",
-    "title": "全家聖誕檔期：Let's Café 大杯美式／拿鐵第 2 杯 10 元、霜淇淋 2 支 55 元",
-    "note": "12/25–12/29。同檔期 Snickers 花生／杏仁巧克力買 1 送 1，三層抽取式衛生紙買 1 送 2。",
-    "href": "https://www.chinatimes.com/realtimenews/20261224002473-260405",
-    "expires": "2026-12-29T23:59:00+08:00",
-    "added": "2026-12-25T08:07:34+08:00"
-  },
-  {
     "id": "sanshang-bucket-6get6-0114",
     "category": "吃喝",
     "title": "三商炸雞 6 塊炸雞桶送 6 塊避風塘炸雞桶 390 元",
@@ -414,6 +396,42 @@
     "added": "2026-12-29T08:07:44+08:00"
   },
   {
+    "id": "familymart-nye-coffee-39-0105",
+    "category": "吃喝",
+    "title": "全家跨年：大杯特濃美式／拿鐵單杯 39 元、元旦全盈+PAY 買 30 送 30",
+    "note": "12/31–1/1 門市大杯特濃美式、拿鐵、金桔揪喝檸單杯 39 元。1/1 上午 10 點起 APP 用全盈+PAY 大杯特濃美式／拿鐵買 30 送 30。1/1–1/5 門市買指定商品滿 688 元送好禮 4 選 1。",
+    "href": "https://supertaste.tvbs.com.tw/food/363148",
+    "expires": "2027-01-05T23:59:00+08:00",
+    "added": "2026-12-30T08:07:45+08:00"
+  },
+  {
+    "id": "seven-nye-premium-7get7-0103",
+    "category": "吃喝",
+    "title": "7-11 元旦：大杯精品美式、精品拿鐵、精品馥芮白買 7 送 7",
+    "note": "1/1–1/3，可寄杯。",
+    "href": "https://supertaste.tvbs.com.tw/food/363148",
+    "expires": "2027-01-03T23:59:00+08:00",
+    "added": "2026-12-30T08:07:45+08:00"
+  },
+  {
+    "id": "hilife-coffee-29-0103",
+    "category": "吃喝",
+    "title": "萊爾富大杯美式、拿鐵、四季春、紅玉紅茶單杯 29 元",
+    "note": "1/2–1/3。",
+    "href": "https://supertaste.tvbs.com.tw/food/363148",
+    "expires": "2027-01-03T23:59:00+08:00",
+    "added": "2026-12-30T08:07:45+08:00"
+  },
+  {
+    "id": "okmart-wed-2get2-0119",
+    "category": "吃喝",
+    "title": "OK mart 每週三大杯極淬莊園美式、拿鐵同品項買 2 送 2",
+    "note": "12/30 起每週三，到 1/19。大杯美式加 2 顆茶葉蛋 49 元、大杯鮮奶拿鐵加 2 顆茶葉蛋 59 元。",
+    "href": "https://supertaste.tvbs.com.tw/food/363148",
+    "expires": "2027-01-19T23:59:00+08:00",
+    "added": "2026-12-30T08:07:45+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -441,13 +459,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-alien-isolation-1229",
+    "id": "epic-the-survivalists-1230",
     "category": "軟體訂閱",
-    "title": "Epic 年末限免：《異形：孤立 Alien: Isolation》",
-    "note": "評價很高的恐怖生存遊戲。免費領取到台灣時間 12/30 凌晨 0 點，領了就永久在帳號裡。",
-    "href": "https://gamerant.com/epic-games-store-free-alien-isolation-dec-28/",
-    "expires": "2026-12-30T00:00:00+08:00",
-    "added": "2026-12-29T08:07:44+08:00"
+    "title": "Epic 年末限免：《The Survivalists》",
+    "note": "合作生存遊戲。Epic 免費遊戲追蹤站列 12/29–12/30，台灣時間約 12/31 凌晨 0 點換下一款，領了就永久在帳號裡。",
+    "href": "https://www.epicfree.games/epic-free-games-history/2026/12",
+    "expires": "2026-12-31T00:00:00+08:00",
+    "added": "2026-12-30T08:07:45+08:00"
   },
   {
     "id": "health-coins-300",
