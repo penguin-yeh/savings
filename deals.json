@@ -162,24 +162,6 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "pxmart-hotpot-fest-1230",
-    "category": "居家生活",
-    "title": "全聯／大全聯火鍋祭：國產豬肉滿 199 折 10、急凍精肉任 2 件折 20",
-    "note": "12/4–12/30，國產生鮮冷藏豬肉單筆滿199折10元、急凍精肉任2件折20元、鮮魚冷凍便利包任2件折20元；詹姆士監製鍋物湯底149–189元。",
-    "href": "https://tw.news.yahoo.com/%E8%A9%B9%E5%A7%86%E5%A3%AB%E7%9B%A3%E8%A3%BD%E6%B9%AF%E5%BA%95%E9%80%B2%E5%85%A8%E8%81%AF-%E6%84%9B%E8%B2%B7%E9%87%8F%E8%B2%A9%E9%AE%AE%E8%94%AC%E9%99%90%E6%99%82%E9%99%8D%E5%83%B9-184225463.html",
-    "expires": "2026-12-30T23:59:00+08:00",
-    "added": "2026-12-04T08:23:03+08:00"
-  },
-  {
-    "id": "ikea-family-85off-1230",
-    "category": "居家生活",
-    "title": "IKEA 宜家卡卡友價 85 折起：沙發、餐桌椅、暖被",
-    "note": "12/1–12/30 免費加入宜家卡即可，填充玩具全面 85 折，精選沙發、餐桌椅、暖被／特暖被 85 折起；數量有限。",
-    "href": "https://www.ikea.com.tw/zh/family/offer",
-    "expires": "2026-12-30T23:59:00+08:00",
-    "added": "2026-12-08T08:14:34+08:00"
-  },
-  {
     "id": "taiwater-ebill-7eleven-50-2026",
     "category": "居家生活",
     "title": "台水首次申辦 E 帳單送 7-11 50 元禮券＋折水費",
@@ -250,15 +232,6 @@
     "href": "https://www.upmedia.mg/tw/lifestyle/deals/276271",
     "expires": "2026-12-31T23:59:00+08:00",
     "added": "2026-12-07T08:17:11+08:00"
-  },
-  {
-    "id": "ubereats-wed-pickup-50-dec",
-    "category": "吃喝",
-    "title": "Uber Eats 12 月每週三自取五折",
-    "note": "每週三輸入當週代碼：12/9「週三好點」、12/16「週三好取」、12/23「週三好省」、12/30「週三好搶」；分眾發放，部分帳號不符資格（App 有橫幅才能用）。",
-    "href": "https://www.ptt.cc/bbs/Lifeismoney/M.1796746462.A.406.html",
-    "expires": "2026-12-30T23:59:00+08:00",
-    "added": "2026-12-09T08:21:08+08:00"
   },
   {
     "id": "hilife-japan-drinks-buy2get1-0126",
@@ -432,6 +405,24 @@
     "added": "2026-12-30T08:07:45+08:00"
   },
   {
+    "id": "teatop-wintermelon-bogo-0101",
+    "category": "吃喝",
+    "title": "TEA TOP 第一味：大杯冬瓜青茶系列送大杯日月潭紅茶",
+    "note": "12/31–1/1。要先到官方活動貼文拿優惠碼，門市每位會員每天 2 組，商場門市不適用。",
+    "href": "https://supertaste.tvbs.com.tw/food/363206",
+    "expires": "2027-01-01T23:59:00+08:00",
+    "added": "2026-12-31T08:07:33+08:00"
+  },
+  {
+    "id": "fafa-6cups-88off-0117",
+    "category": "吃喝",
+    "title": "發發牧場：飲料單筆滿 6 杯 88 折",
+    "note": "12/30–1/17。",
+    "href": "https://supertaste.tvbs.com.tw/food/363206",
+    "expires": "2027-01-17T23:59:00+08:00",
+    "added": "2026-12-31T08:07:33+08:00"
+  },
+  {
     "id": "firefox-vpn-unlimited",
     "category": "軟體訂閱",
     "title": "Firefox 內建免費 VPN 流量無上限",
@@ -459,13 +450,13 @@
     "added": "2026-12-16T01:11:26+08:00"
   },
   {
-    "id": "epic-the-survivalists-1230",
+    "id": "epic-another-crabs-treasure-1231",
     "category": "軟體訂閱",
-    "title": "Epic 年末限免：《The Survivalists》",
-    "note": "合作生存遊戲。Epic 免費遊戲追蹤站列 12/29–12/30，台灣時間約 12/31 凌晨 0 點換下一款，領了就永久在帳號裡。",
-    "href": "https://www.epicfree.games/epic-free-games-history/2026/12",
-    "expires": "2026-12-31T00:00:00+08:00",
-    "added": "2026-12-30T08:07:45+08:00"
+    "title": "Epic 年末限免：《Another Crab's Treasure 寄居蟹的寶藏》",
+    "note": "類魂動作遊戲。免費領取到台灣時間約 1/1 凌晨 0 點，領了就永久在帳號裡。",
+    "href": "https://gg.deals/freebie/epic-mystery-freebies-holiday-2026/",
+    "expires": "2027-01-01T00:00:00+08:00",
+    "added": "2026-12-31T08:07:33+08:00"
   },
   {
     "id": "health-coins-300",
@@ -570,16 +561,6 @@
     "href": "https://whosrising.com/",
     "expires": null,
     "added": "2026-12-04T08:23:04+08:00",
-    "source": "Threads"
-  },
-  {
-    "id": "pxmart-james-sauerkraut-pot",
-    "category": "網友推薦",
-    "title": "全聯美味堂 × 詹姆士「東北酸菜白肉鍋」179 元",
-    "note": "Threads 網友推爆、之前一上架就被搶空的聯名湯底回歸，加熱即食、酸香開胃；火鍋祭期間（至 12/30）特價 179 元。另有胡椒豬肚雞煲 189 元。",
-    "href": "https://www.walkerland.com.tw/subject/view/425877",
-    "expires": "2026-12-30T23:59:00+08:00",
-    "added": "2026-12-08T08:14:34+08:00",
     "source": "Threads"
   },
   {
